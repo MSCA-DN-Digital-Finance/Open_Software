@@ -47238,14 +47238,14 @@
       "fingerprint": {
         "id": 1134924329,
         "full_name": "QuantLet/FINDER-LLM",
-        "pushed_at": "2026-11-22T16:08:16Z",
+        "pushed_at": "2026-12-01T21:37:33Z",
         "default_branch": "main",
         "description": null,
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "fc16311314e134ef6de4940505812a6b2f232d2a",
+      "commit": "548feb4f2d0e1d2ea0fa8e5a47581d75fe0e8876",
       "metainfo": [
         {
           "path": "Metainfo.txt",
@@ -47262,7 +47262,7 @@
         "david86888",
         "rahu12t111"
       ],
-      "scanned_on": "2026-11-23"
+      "scanned_on": "2026-12-02"
     },
     "1135788612": {
       "fingerprint": {
@@ -47286,14 +47286,14 @@
       "fingerprint": {
         "id": 1137415271,
         "full_name": "QuantLet/onchain-insights",
-        "pushed_at": "2026-11-28T00:00:47Z",
+        "pushed_at": "2026-12-01T09:51:43Z",
         "default_branch": "main",
         "description": "Data collection and analysis for onchain liquidity reserves for stablecoin pairs",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "1de905cfae2ce6e3963293e0213924d619f981d4",
+      "commit": "a3786efc10ef94c5eaff37f8d0beb5e36c276575",
       "metainfo": [
         {
           "path": "1. USDE binance depeg/Metainfo.txt",
@@ -47439,7 +47439,7 @@
         "ochaff",
         "ochaffard"
       ],
-      "scanned_on": "2026-11-28"
+      "scanned_on": "2026-12-02"
     },
     "1146941736": {
       "fingerprint": {
@@ -52542,14 +52542,14 @@
       "fingerprint": {
         "id": 1236731445,
         "full_name": "QuantLet/Spline-EMD-vs.-IRMF-Test",
-        "pushed_at": "2026-10-31T11:54:50Z",
+        "pushed_at": "2026-11-30T23:28:43Z",
         "default_branch": "main",
         "description": null,
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "8e00357612a49ae7ec185a15a45ffb4f76cdda1e",
+      "commit": "552188137f0e426482973e56c9a685857c68e3f4",
       "metainfo": [
         {
           "path": "Metainfo.txt",
@@ -52565,7 +52565,7 @@
         "EmmaW-0731",
         "StefanGam"
       ],
-      "scanned_on": "2026-11-13"
+      "scanned_on": "2026-12-02"
     },
     "1241287755": {
       "fingerprint": {
