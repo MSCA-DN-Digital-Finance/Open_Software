@@ -52658,9 +52658,9 @@
       "fingerprint": {
         "id": 1255768826,
         "full_name": "QuantLet/GNN_XAI_Stability",
-        "pushed_at": "2026-11-08T19:50:09Z",
+        "pushed_at": "2026-12-02T19:37:55Z",
         "default_branch": "main",
-        "description": "Testing SHAP Stability under Distribution Shift in Graph-Enhanced Fraud Detection. Per-feature Jensen-Shannon explanation-stability framework with block-bootstrap CIs and a paired block-permutation test, validated on IEEE-CIS and Elliptic.",
+        "description": "Attribution Scale and SHAP Stability Rankings in Fraud Detection. Replication code and aggregate data for IEEE-CIS and Elliptic.",
         "language": "Python",
         "license": {
           "key": "mit",
@@ -52671,295 +52671,26 @@
         },
         "archived": false
       },
-      "commit": "7b66364bdebb277392a648b3d705bafd55c94dd2",
+      "commit": "ff189667040bcb5fe9b8d95978e526ce5024429c",
       "metainfo": [
-        {
-          "path": "F1_framework_overview/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F1_framework_overview",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "(none -- standalone)",
-            "description": "Schematic of the audit design, in two panels. (a) The inferential unit is the COMPLETE REFIT: a single paired fit"
-          }
-        },
-        {
-          "path": "F2_js_bars_with_ci/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F2_js_bars_with_ci",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "stability_xgb_tab_vs_xgb_sage_l1_block_time.parquet",
-            "description": "Top 30 most unstable features: JS divergence bars with 95% block-bootstrap CIs for xgb_tab vs xgb_sage_l1. Stars mark features flagged"
-          }
-        },
-        {
-          "path": "F3_frac_significant_by_config/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F3_frac_significant_by_config",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "stability_xgb_tab_vs_xgb_sage_l1_block_time.parquet, stability_xgb_tab_vs_xgb_sage_l2_block_time.parquet, stability_xgb_tab_vs_xgb_noise_inj_block_time.parquet, stability_xgb_tab_vs_xgb_random_emb_block_time.parquet, stability_xgb_tab_vs_xgb_permuted_emb_block_time.parquet, stability_catb_tab_vs_catb_sage_l1_block_time.parquet",
-            "description": "Per-configuration fraction of features flagged by the BH-ranked block-permutation diagnostic across the six canonical hybrid-vs-tabular and column-augmentation control-vs-tabular comparisons. The"
-          }
-        },
-        {
-          "path": "F3b_persistence_bimodal/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F3b_persistence_bimodal",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T1b_attribution_persistence.csv",
-            "description": "Attribution-persistence-ratio plot per configuration across three groups: real embedding (red) in [0.87, 1.08], covariance-matched control (amber) at 0.55, and diagonal/permutation"
-          }
-        },
-        {
-          "path": "F6_roc_curves_with_delong/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F6_roc_curves_with_delong",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "preds_{config}_temporal.parquet, 13 files for the main IEEE-CIS configurations",
-            "description": "ROC curves under the temporal split for the 13 main IEEE-CIS tree-learner configurations: two tabular baselines, sage_only, three hybrids, six"
-          }
-        },
-        {
-          "path": "F7_reliability_curves/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F7_reliability_curves",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "calibration_{config}_temporal.parquet, 13 files for the main IEEE-CIS configurations",
-            "description": "Reliability (calibration) curves under the temporal split for the 13 main IEEE-CIS tree-learner configurations: two tabular baselines, sage_only, three hybrids,"
-          }
-        },
-        {
-          "path": "F9_layer_ablation/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F9_layer_ablation",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "stability_xgb_tab_vs_xgb_sage_l1_block_time.parquet, stability_xgb_tab_vs_xgb_sage_l2_block_time.parquet",
-            "description": "Layer ablation: per-feature stability gain delta_k under L1 vs L2 SAGE embeddings."
-          }
-        },
-        {
-          "path": "F_null_pvalue_hist/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "F_null_pvalue_hist",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "F_null_pvalue_hist.csv (the 2,430 pooled raw p-values; committed, self-contained)",
-            "description": "Figure E.8. Pooled per-feature raw block-permutation p-values under the empirical re-seeded-baseline null: configuration B is the same xgb_tab model refit"
-          }
-        },
-        {
-          "path": "GNNXAI_catb_resolution/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_catb_resolution",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T_ieee_catb_conditioning.csv, ece_eps_probe.csv (both committed; drive the figure). Produced by scripts/ieee_catb_conditioning.py and scripts/ece_eps_probe.py, which refit CatBoost on the cached inputs.",
-            "description": "The CatBoost embedding-conditioning resolution floor. Perturbing the frozen embedding by a relative 1e-7 -- below float32 machine epsilon, i.e. below"
-          }
-        },
-        {
-          "path": "GNNXAI_degeneracy_support/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_degeneracy_support",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "degeneracy_audit.csv (committed; drives the figure). Produced by scripts/degeneracy_audit.py from the per-feature SHAP caches, which are git-ignored and archived externally.",
-            "description": "Degenerate-feature census and the live common support. A tabular column that neither configuration ever splits on has SHAP identically zero"
-          }
-        },
-        {
-          "path": "GNNXAI_estimator_adjudication/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_estimator_adjudication",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "binning_adjudication.csv, scale_confound.csv (both committed; drive the figure). Produced by scripts/binning_adjudication.py and scripts/scale_confound.py from the per-feature SHAP caches.",
-            "description": "Bin-free estimator adjudication and the attribution-scale confound. Under equal-width bins the IEEE-CIS XGBoost headline clears its null, and so do"
-          }
-        },
         {
           "path": "GNNXAI_ieee_paired/Metainfo.txt",
           "fields": {
             "nameofquantlet": "GNNXAI_ieee_paired",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "datafile": "Seed-level replication data in reference/. Original IEEE-CIS transactions are available from the Kaggle competition after acceptance of its rules.",
-            "description": "Replication code and aggregate data for SHAP Stability Across Random and Forward-Time Validation in Graph-Augmented Fraud Detection. Twenty paired IEEE-CIS"
-          }
-        },
-        {
-          "path": "GNNXAI_instance_level/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_instance_level",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "instance_level_agreement.csv, instance_level_null_band_matched.csv (both committed; drive the figure). Produced by scripts/instance_level_check.py from the per-row SHAP caches.",
-            "description": "Per-row explanation agreement against both nulls. The marginal diagnostic is necessary but not sufficient for explanation comparability, and because both"
-          }
-        },
-        {
-          "path": "GNNXAI_mde_repoint/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_mde_repoint",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "mde_repointed.csv (committed; drives the figure). Produced by scripts/mde_repoint.py from the injection sweep.",
-            "description": "Minimum detectable effect of the band-referenced decision rule, read against both references. Injecting a controlled true stabilization into the real"
-          }
-        },
-        {
-          "path": "GNNXAI_null_bands/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_null_bands",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "null_bands_all.csv, single_set_stability.csv, T8_elliptic_stability_singleset.csv (all committed; drive the figure). The per-seed re-seeded refit SHAP caches that null_bands_construction.py consumes to PRODUCE null_bands_all.csv",
-            "description": "Leave-one-out pairwise re-seeded null-band construction and the single-panel verdict figure. The empirical null is drawn from all pairwise comparisons (seed_i,"
-          }
-        },
-        {
-          "path": "GNNXAI_null_bands_matched/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_null_bands_matched",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "null_bands_matched.csv, null_bands_all_regen.csv (both committed; drive the figure). Produced by scripts/null_refit_covmatched.py and scripts/null_bands_matched.py from the re-seeded refit caches, which are git-ignored",
-            "description": "Shape-matched re-seeded null bands. The committed pairwise band re-seeds a 486-column baseline against itself, but the headline contrast compares 486"
-          }
-        },
-        {
-          "path": "GNNXAI_pipeline/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_pipeline",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "Raw IEEE-CIS Fraud Detection and Elliptic Bitcoin datasets (public; downloaded via scripts/00_prepare_data.py, Kaggle account required). Intermediate SHAP/embedding caches are large",
-            "description": "Single end-to-end entry point that regenerates every cache the figure/table Quantlets consume, in a fixed idempotent order: embeddings -> hybrid"
-          }
-        },
-        {
-          "path": "GNNXAI_scale_invariance/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "GNNXAI_scale_invariance",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under\nDistribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "quantile_scale_invariance.csv (committed; drives the figure). Produced by scripts/quantile_scale_invariance.py from the per-feature SHAP caches.",
-            "description": "Direct scale-invariance test of the primary estimator. The quantile-bin diagnostic sets its bin edges from the pooled sample, so shrinking"
+            "author": "Ioana Delia Diaconu, Daniel Traian Pele",
+            "publishedin": "Attribution Scale and SHAP Stability Rankings in Fraud Detection (manuscript)",
+            "datafile": "Aggregate reference data in GNNXAI_ieee_paired/reference and GNNXAI_ieee_paired/elliptic_refits. Original transaction data from Kaggle.",
+            "description": "Replication code and aggregate data for paired SHAP stability comparisons on IEEE-CIS and fixed-training refits on IEEE-CIS and Elliptic. Includes"
           }
         },
         {
           "path": "Metainfo.txt",
           "fields": {
             "nameofquantlet": "GNN_XAI_Stability",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "IEEE-CIS Fraud Detection (Kaggle, public): train_transaction.csv, train_identity.csv. Elliptic Bitcoin Dataset (Kaggle, public): elliptic_txs_features.csv, elliptic_txs_classes.csv, elliptic_txs_edgelist.csv.",
-            "description": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift. A per-feature SHAP attribution-stability diagnostic: Jensen-Shannon divergence across random"
-          }
-        },
-        {
-          "path": "T1_performance/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T1_performance",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T1_performance.csv",
-            "description": "AUC, PR-AUC, Brier, ECE, and within-split DeLong z (vs xgb_tab) across all 26 (config, split) cells of the main IEEE-CIS"
-          }
-        },
-        {
-          "path": "T2_stability_summary/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T2_stability_summary",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T2_stability_summary.csv",
-            "description": "Algorithm 1 (block-bootstrap) primary stability comparisons -- mean JS, mean delta_k, BH-flagged fraction, CI-sep fraction."
-          }
-        },
-        {
-          "path": "T2b_cross_config/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T2b_cross_config",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T2b_cross_config.csv",
-            "description": "T2b cross-pair test: control vs real-embedding hybrid -- residual stability channel beyond column augmentation."
-          }
-        },
-        {
-          "path": "T3_robustness_controls/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T3_robustness_controls",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T3_robustness_controls.csv",
-            "description": "Four robustness control configurations against xgb_tab: random embedding (diagonal scale), permuted embedding (diagonal scale, column marginals preserved), noise-injected embedding (small"
-          }
-        },
-        {
-          "path": "T5_feature_class_decomposition/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T5_feature_class_decomposition",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T5_feature_class_decomposition.csv",
-            "description": "Per-feature-class decomposition: entity-related (33) vs non-entity (453). XGBoost ratio 2.50x; CatBoost ratio 0.91x."
-          }
-        },
-        {
-          "path": "T6_tuned_hybrid/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T6_tuned_hybrid",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T6_tuned_hybrid.csv",
-            "description": "Hyperparameter-tuned xgb_sage_l1_tuned via Optuna TPE (25 trials). Recovers 68% of pinned hybrid's temporal-AUC gap."
-          }
-        },
-        {
-          "path": "T7_temporal_cutoff_robustness/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T7_temporal_cutoff_robustness",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T7_temporal_cutoff_robustness.csv",
-            "description": "Robustness across 60/40, 70/30, 80/20 temporal cutoffs. Flagged fraction clusters at 52.5/53.7/49.2; delta_k essentially flat."
-          }
-        },
-        {
-          "path": "T8_elliptic_stability/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T8_elliptic_stability",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T8_elliptic_stability.csv",
-            "description": "Elliptic Bitcoin replication (single-set, quantile bins), read against the Elliptic XGBoost leave-one-out pairwise null band [26.7%, 40.6%]. XGBoost headline xgb_tab"
-          }
-        },
-        {
-          "path": "T_covmatched_control/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T_covmatched_control",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T_covmatched_control.csv (results of the two pairwise diagnostics; reproduced by scripts/run_covmatched_control.py in the main pipeline)",
-            "description": "Covariance-matched embedding control: xgb_covmatched_emb is drawn from N(0, Sigma_hat) with Sigma_hat the empirical 64x64 covariance of the real layer-one GraphSAGE"
-          }
-        },
-        {
-          "path": "T_null_calibration/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "T_null_calibration",
-            "author": "Delia Diaconu, Daniel Traian Pele",
-            "publishedin": "Do Graph Embeddings Stabilize SHAP? A Controlled Decomposition under Distribution Shift (submitted, Expert Systems with Applications)",
-            "datafile": "T_null_calibration.csv (results of the size check; reproduced by scripts/run_null_calibration.py in the main pipeline)",
-            "description": "Null-resampling size check for Algorithm 1. Trains a second copy of xgb_tab under a different XGBoost random_state (seed 43, vs"
+            "author": "Ioana Delia Diaconu, Daniel Traian Pele",
+            "publishedin": "Attribution Scale and SHAP Stability Rankings in Fraud Detection (manuscript)",
+            "datafile": "Aggregate reference data in GNNXAI_ieee_paired/reference and GNNXAI_ieee_paired/elliptic_refits. Original transaction data from Kaggle.",
+            "description": "Replication code and aggregate data for paired SHAP stability comparisons on IEEE-CIS and fixed-training refits on IEEE-CIS and Elliptic. Includes"
           }
         }
       ],
@@ -52967,7 +52698,7 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-11-13"
+      "scanned_on": "2026-12-03"
     },
     "1275184857": {
       "fingerprint": {
