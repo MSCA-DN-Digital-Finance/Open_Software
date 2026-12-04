@@ -13509,14 +13509,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-11-16T17:02:04Z",
+        "pushed_at": "2026-12-04T00:01:54Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "a84ce92d9fda830b1970da18839c00daaa914e49",
+      "commit": "85240fb46484756dac4029ca8d4c0671487ad6a2",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -15052,6 +15052,16 @@
           }
         },
         {
+          "path": "SFEcompounding/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcompounding",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Converts the observed one-year US Treasury zero yield to equivalent annual, semiannual, quarterly, monthly and daily rates for an investment"
+          }
+        },
+        {
           "path": "SFEdynCop2dim/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEdynCop2dim",
@@ -15067,6 +15077,16 @@
             "author": "Ostap Okhrin, Piedad Castro",
             "publishedin": "Statistics of Financial Markets",
             "description": "plots the time series from estimated dependence parameter for the copula families Clayton and Gumbel. The empirical residuals are calculated"
+          }
+        },
+        {
+          "path": "SFEforwardFX/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEforwardFX",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes long and short settlements in USD for a forward on EUR 1 million, using two observed euro closes and"
           }
         },
         {
@@ -15097,6 +15117,16 @@
           }
         },
         {
+          "path": "SFEshortCall/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEshortCall",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Prices one written European call and plots the writer’s payoff and financed profit separately at expiry."
+          }
+        },
+        {
           "path": "SFEsimOU/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEsimOU",
@@ -15121,6 +15151,16 @@
             "author": "Anton Andriyashin, Roman Timofeev, Patricia Evite",
             "publishedin": "Statistics of Financial Markets",
             "description": "Simulates a Wiener process."
+          }
+        },
+        {
+          "path": "SFSbottomstraddle/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFSbottomstraddle",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Combines a long call and a long put at the same strike. Calculates the cost, expiry payoff and financed profit"
           }
         },
         {
@@ -15166,7 +15206,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-11-16"
+      "scanned_on": "2026-12-04"
     },
     "72649752": {
       "fingerprint": {
@@ -52658,7 +52698,7 @@
       "fingerprint": {
         "id": 1255768826,
         "full_name": "QuantLet/GNN_XAI_Stability",
-        "pushed_at": "2026-12-02T19:37:55Z",
+        "pushed_at": "2026-12-03T07:59:00Z",
         "default_branch": "main",
         "description": "Attribution Scale and SHAP Stability Rankings in Fraud Detection. Replication code and aggregate data for IEEE-CIS and Elliptic.",
         "language": "Python",
@@ -52671,7 +52711,7 @@
         },
         "archived": false
       },
-      "commit": "ff189667040bcb5fe9b8d95978e526ce5024429c",
+      "commit": "cf2d7b8404ff77274671a4d5caed492a7fe3ba6f",
       "metainfo": [
         {
           "path": "GNNXAI_ieee_paired/Metainfo.txt",
@@ -52698,7 +52738,7 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-03"
+      "scanned_on": "2026-12-04"
     },
     "1275184857": {
       "fingerprint": {
