@@ -211,7 +211,7 @@ python3 scripts/sync_zenodo.py --write  # Refresh the generated feed
 | [MSM](https://github.com/QuantLet/MSM) | QuantLet | 12;13 | Jupyter Notebook | 2015-10-19 | [13 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-44526513) |
 | [SFE_class_2015](https://github.com/QuantLet/SFE_class_2015) | QuantLet | 7;12;15 | Jupyter Notebook | 2015-12-04 | [21 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-47378199) |
 | [SFM2-SS16-ToDo](https://github.com/QuantLet/SFM2-SS16-ToDo) | QuantLet | 11 | Jupyter Notebook | 2016-05-02 | [10 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-57884663) |
-| [SFE](https://github.com/QuantLet/SFE) | QuantLet | 14;15 | R | 2016-10-27 | [175 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-72103182) |
+| [SFE](https://github.com/QuantLet/SFE) | QuantLet | 14;15 | R | 2016-10-27 | [176 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-72103182) |
 | [MVA](https://github.com/QuantLet/MVA) | QuantLet | 8 | Jupyter Notebook | 2016-11-08 | [169 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-73212746) |
 | [SPM](https://github.com/QuantLet/SPM) | QuantLet | 7 | Jupyter Notebook | 2016-11-30 | [62 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-75185183) |
 | [DeepLearning](https://github.com/QuantLet/DeepLearning) | QuantLet | 12 | Jupyter Notebook | 2019-02-05 | [8 DOIs](https://msca-dn-digital-finance.github.io/Open_Software/#software/quantlet-169274763) |
