@@ -13509,14 +13509,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-04T00:01:54Z",
+        "pushed_at": "2026-12-06T10:02:12Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "85240fb46484756dac4029ca8d4c0671487ad6a2",
+      "commit": "23d530e83e288d9e893ed1f3026474b97ddab45e",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -14181,7 +14181,7 @@
           "path": "QID-3166-SFEspeed/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEspeed",
-            "author": "Andreas Golle, Awdesch Melzer",
+            "author": "Andreas Golle, Awdesch Melzer\nAuthor[Python]: OpenAI Codex (at the request of Wolfgang K. Härdle)",
             "publishedin": "Statistics of Financial Markets",
             "description": "Plots the speed of a call option as a function of the time to maturity and the asset price."
           }
@@ -15052,16 +15052,6 @@
           }
         },
         {
-          "path": "SFEcompounding/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "SFEcompounding",
-            "author": "Daniel Traian Pele",
-            "publishedin": "Statistics of Financial Markets",
-            "datafile": "observations.csv",
-            "description": "Converts the observed one-year US Treasury zero yield to equivalent annual, semiannual, quarterly, monthly and daily rates for an investment"
-          }
-        },
-        {
           "path": "SFEdynCop2dim/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEdynCop2dim",
@@ -15077,16 +15067,6 @@
             "author": "Ostap Okhrin, Piedad Castro",
             "publishedin": "Statistics of Financial Markets",
             "description": "plots the time series from estimated dependence parameter for the copula families Clayton and Gumbel. The empirical residuals are calculated"
-          }
-        },
-        {
-          "path": "SFEforwardFX/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "SFEforwardFX",
-            "author": "Daniel Traian Pele",
-            "publishedin": "Statistics of Financial Markets",
-            "datafile": "observations.csv",
-            "description": "Computes long and short settlements in USD for a forward on EUR 1 million, using two observed euro closes and"
           }
         },
         {
@@ -15117,16 +15097,6 @@
           }
         },
         {
-          "path": "SFEshortCall/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "SFEshortCall",
-            "author": "Daniel Traian Pele",
-            "publishedin": "Statistics of Financial Markets",
-            "datafile": "observations.csv",
-            "description": "Prices one written European call and plots the writer’s payoff and financed profit separately at expiry."
-          }
-        },
-        {
           "path": "SFEsimOU/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEsimOU",
@@ -15151,16 +15121,6 @@
             "author": "Anton Andriyashin, Roman Timofeev, Patricia Evite",
             "publishedin": "Statistics of Financial Markets",
             "description": "Simulates a Wiener process."
-          }
-        },
-        {
-          "path": "SFSbottomstraddle/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "SFSbottomstraddle",
-            "author": "Daniel Traian Pele",
-            "publishedin": "Statistics of Financial Markets",
-            "datafile": "observations.csv",
-            "description": "Combines a long call and a long put at the same strike. Calculates the cost, expiry payoff and financed profit"
           }
         },
         {
@@ -15206,7 +15166,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-04"
+      "scanned_on": "2026-12-06"
     },
     "72649752": {
       "fingerprint": {
@@ -54285,6 +54245,166 @@
         "stefanacioban"
       ],
       "scanned_on": "2026-11-26"
+    },
+    "1485092004": {
+      "fingerprint": {
+        "id": 1485092004,
+        "full_name": "QuantLet/SFE6",
+        "pushed_at": "2026-12-06T09:41:29Z",
+        "default_branch": "main",
+        "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
+        "language": "Python",
+        "license": null,
+        "archived": false
+      },
+      "commit": "0b54b442a824e4b645138294598f93c8be38d2ed",
+      "metainfo": [
+        {
+          "path": "Ch01/SFEcompounding/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcompounding",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Converts the observed one-year US Treasury zero yield to equivalent annual, semiannual, quarterly, monthly and daily rates for an investment"
+          }
+        },
+        {
+          "path": "Ch01/SFEforwardFX/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEforwardFX",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes long and short settlements in USD for a forward on EUR 1 million, using two observed euro closes and"
+          }
+        },
+        {
+          "path": "Ch01/SFEshortCall/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEshortCall",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Prices one written European call and plots the writer’s payoff and financed profit separately at expiry."
+          }
+        },
+        {
+          "path": "Ch01/SFSbottomstraddle/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFSbottomstraddle",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Combines a long call and a long put at the same strike. Calculates the cost, expiry payoff and financed profit"
+          }
+        },
+        {
+          "path": "Ch02/SFEPutCall/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEPutCall",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Checks put-call parity, the lower price bounds and convexity in the strike for 90-day European options on Amazon."
+          }
+        },
+        {
+          "path": "Ch02/SFEbinaryOnePeriod/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbinaryOnePeriod",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Prices the 90-day Amazon call in a one-period binary model by the hedge portfolio and by the martingale measure."
+          }
+        },
+        {
+          "path": "Ch02/SFEexerput/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEexerput",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Solves for the put strike and position size of a static portfolio insurance with a floor, for both cases of"
+          }
+        },
+        {
+          "path": "Ch02/SFEforwardCIP/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEforwardCIP",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Prices a 90-day EUR/USD forward by covered interest parity and values the Chapter 1 forward with delivery rate 1.17 USD"
+          }
+        },
+        {
+          "path": "Ch02/SFEoptman/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEoptman",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Plots the terminal value of an insured and an uninsured Amazon portfolio with capital USD 100000 and floor USD 95000."
+          }
+        },
+        {
+          "path": "Ch03/SFEBinomial/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEBinomial",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Shows the binomial distribution of the number of up moves in a 90-step Cox-Ross-Rubinstein tree for Amazon and its normal"
+          }
+        },
+        {
+          "path": "Ch03/SFEclt/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEclt",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Illustrates the central limit theorem: the price of the 90-day Amazon call in an n-step binomial tree converges to the"
+          }
+        },
+        {
+          "path": "Ch03/SFEcorr/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcorr",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes covariance, correlation and the variance of the sum of daily Amazon and S&P 500 log returns from May to"
+          }
+        },
+        {
+          "path": "Ch03/SFElognormal/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElognormal",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes the lognormal distribution of the Amazon price at the 25 November 2026 expiry under the Black-Scholes model and compares"
+          }
+        },
+        {
+          "path": "Ch03/SFEreturnMoments/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEreturnMoments",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Estimates mean, volatility, skewness and kurtosis of daily and monthly S&P 500 log returns from January 2017 to November 2026"
+          }
+        }
+      ],
+      "contributors": [
+        "StefanGam",
+        "danpele"
+      ],
+      "scanned_on": "2026-12-06"
     }
   },
   "users": {
