@@ -28,6 +28,33 @@
       "irp_titles": "Challenges and opportunities for the uptaking of technological development by industry"
     },
     {
+      "id": "applications-of-interpretable-and-explainable-machine-learning-in-insurance-pricing",
+      "irp_numbers": "16",
+      "researcher_names": "Jens Reil",
+      "title": "Applications of interpretable and explainable machine learning in insurance pricing",
+      "authors": "Jens Reil, Axel Pison, Marcos R. Machado",
+      "year": "2026",
+      "subjects": "Insurance pricing; Non-life; Explainable AI; XAI; SHAP; LIME; Artificial Intelligence; Machine Learning",
+      "summary": "This paper examines the application of interpretable and explainable machine learning (ML) to motor-insurance claim frequency and severity modeling, using generalized linear models (GLMs) as actuarial benchmarks. LightGBM, XGBoost, and a multi-layer perceptron are compared with Poisson and Gamma GLMs on data from a Dutch insurer. The study reports predictive-error measures and illustrates model behavior using SHAP and LIME, complemented by semi-structured interviews with five insurance professionals. The observed performance differences are small and depend on the model and metric: the MLP attains a lower mean absolute error than the GLM for both tasks but a slightly higher root mean squared error for claim frequency. The explanation analyses illustrate model-specific feature contributions, while the interviews identify transparency, validation, and governance concerns relevant to practical adoption. The study provides a case-based comparison of actuarial and ML methods and highlights the additional validation required before their operational use in insurance pricing.",
+      "link": "https://link.springer.com/article/10.1007/s44163-026-02980-9#citeas",
+      "code_url": "https://github.com/MSCA-DN-Digital-Finance/WP3_eXplainable_and_Fair_AI/tree/main/IRP16/Papers/Beyond%20Generalized%20Linear%20Models%3A%20Advancing%20Insurance%20Pricing%20through%20Interpretable%20and%20Explainable%20Machine%20Learning",
+      "data_url": "https://github.com/MSCA-DN-Digital-Finance/WP3_eXplainable_and_Fair_AI/tree/main/IRP16/Papers/Beyond%20Generalized%20Linear%20Models%3A%20Advancing%20Insurance%20Pricing%20through%20Interpretable%20and%20Explainable%20Machine%20Learning",
+      "last_updated": "",
+      "provenance": "",
+      "type": "journal-article",
+      "venue": "Discover Artificial Intelligence",
+      "doi": "10.1007/s44163-026-02980-9",
+      "preprint_url": "",
+      "publication_date": "2026-12-07",
+      "volume": "6",
+      "issue": "",
+      "pages": "2064",
+      "access": "open-access",
+      "license": "CC BY 4.0",
+      "researcher_url": "",
+      "irp_titles": "Investigating the utility of classical XAI methods in financial time series"
+    },
+    {
       "id": "zenodo-24163413",
       "irp_numbers": "14",
       "researcher_names": "Owen Chaffard",
@@ -105,7 +132,7 @@
       "pages": "",
       "access": "open-access",
       "license": "cc-by-4.0",
-      "researcher_url": "https://beta.digital-finance-msca.com/people/jens-reil/",
+      "researcher_url": "https://orcid.org/0009-0008-0240-5702",
       "irp_titles": "Investigating the utility of classical XAI methods in financial time series"
     },
     {
