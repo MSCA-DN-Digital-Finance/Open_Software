@@ -13509,14 +13509,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-06T10:02:12Z",
+        "pushed_at": "2026-12-07T19:51:25Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "23d530e83e288d9e893ed1f3026474b97ddab45e",
+      "commit": "cfba1ef0c3ca4e1c878f72dc773f8eba465a62dd",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -13540,7 +13540,7 @@
           "path": "QID-1143-SFEgamma/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEgamma",
-            "author": "Wolfgang K. Haerdle",
+            "author": "Wolfgang K. Haerdle\nAuthor[Python]: OpenAI Codex (at the request of Wolfgang K. Härdle)",
             "publishedin": "Statistics of Financial Markets",
             "description": "Plots the Gamma of a call option as a function of the time to maturity and the asset price."
           }
@@ -13847,9 +13847,9 @@
           "path": "QID-2273-SFEbsprices/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEbsprices",
-            "author": "Szymon Borak, Elisabeth Bommes\nAuthor[Matlab]: Szymon Borak, Awdesch Melzer",
+            "author": "Szymon Borak, Elisabeth Bommes\nAuthor[Matlab]: Szymon Borak, Awdesch Melzer\nAuthor[Python]: OpenAI Codex (at the request of Wolfgang K. Härdle)",
             "publishedin": "Statistics of Financial Markets",
-            "description": "Calculates and plots BS price as a function of S, K, r, tau, sigma and the payoff at maturity."
+            "description": "Calculates and plots Black-Scholes call prices for two volatilities and two maturities."
           }
         },
         {
@@ -15166,7 +15166,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-06"
+      "scanned_on": "2026-12-07"
     },
     "72649752": {
       "fingerprint": {
@@ -47238,14 +47238,14 @@
       "fingerprint": {
         "id": 1134924329,
         "full_name": "QuantLet/FINDER-LLM",
-        "pushed_at": "2026-12-01T21:37:33Z",
+        "pushed_at": "2026-12-07T14:56:08Z",
         "default_branch": "main",
         "description": null,
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "548feb4f2d0e1d2ea0fa8e5a47581d75fe0e8876",
+      "commit": "0e9820a55fa0ae4d4ca470c25d49daa7ee406303",
       "metainfo": [
         {
           "path": "Metainfo.txt",
@@ -47262,7 +47262,7 @@
         "david86888",
         "rahu12t111"
       ],
-      "scanned_on": "2026-12-02"
+      "scanned_on": "2026-12-07"
     },
     "1135788612": {
       "fingerprint": {
@@ -54250,14 +54250,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-06T09:41:29Z",
+        "pushed_at": "2026-12-07T14:44:45Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "0b54b442a824e4b645138294598f93c8be38d2ed",
+      "commit": "f9f976b05230893ea3f888b779e3db4f8ba329b4",
       "metainfo": [
         {
           "path": "Ch01/SFEcompounding/Metainfo.txt",
@@ -54380,6 +54380,16 @@
           }
         },
         {
+          "path": "Ch03/SFEfxReturns/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfxReturns",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Plots the daily log returns of the EUR/USD and GBP/USD exchange rates from January 2017 to November 2026 for Exercise"
+          }
+        },
+        {
           "path": "Ch03/SFElognormal/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFElognormal",
@@ -54398,13 +54408,72 @@
             "datafile": "observations.csv",
             "description": "Estimates mean, volatility, skewness and kurtosis of daily and monthly S&P 500 log returns from January 2017 to November 2026"
           }
+        },
+        {
+          "path": "Ch03/SFEsumm/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEsumm",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes the standard deviation, annual volatility, skewness and kurtosis of monthly DAX log returns from January 2006 to November 2026"
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-06"
+      "scanned_on": "2026-12-07"
+    },
+    "1487083314": {
+      "fingerprint": {
+        "id": 1487083314,
+        "full_name": "QuantLet/TemperedStablePremiums",
+        "pushed_at": "2026-12-07T13:27:46Z",
+        "default_branch": "main",
+        "description": "Stable and tempered stable log-severity models for computing insurance premiums (Danish fire losses): McCulloch, Kogon-Williams, FFT, Monte Carlo, bootstrap",
+        "language": "Python",
+        "license": null,
+        "archived": false
+      },
+      "commit": "7fdad58d24355c79192274b351638b6243d0acf8",
+      "metainfo": [
+        {
+          "path": "TSPbootstrap/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "TSPbootstrap",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Stable and Tempered Stable Log-Severity Models for Computing Insurance Premiums",
+            "datafile": "danish.csv, results.json, results_tempered_final.json, results_tempered_profile.json",
+            "description": "Nonparametric bootstrap (500 replicates, parallel) of the log-stable, log-tempered-stable and truncated lognormal severity models for the Danish fire insurance losses."
+          }
+        },
+        {
+          "path": "TSPfit/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "TSPfit",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Stable and Tempered Stable Log-Severity Models for Computing Insurance Premiums",
+            "datafile": "danish.csv",
+            "description": "Estimates alpha-stable models for the log of the Danish fire insurance losses by the McCulloch quantile method, the Kogon-Williams regression"
+          }
+        },
+        {
+          "path": "TSPtempered/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "TSPtempered",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Stable and Tempered Stable Log-Severity Models for Computing Insurance Premiums",
+            "datafile": "danish.csv, results.json",
+            "description": "Fits the log-tempered-stable severity model (spectrally positive classical tempered stable law for the log-loss) to the Danish fire insurance losses"
+          }
+        }
+      ],
+      "contributors": [
+        "danpele"
+      ],
+      "scanned_on": "2026-12-07"
     }
   },
   "users": {
