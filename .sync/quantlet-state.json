@@ -13509,14 +13509,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-07T19:51:25Z",
+        "pushed_at": "2026-12-07T21:37:30Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "cfba1ef0c3ca4e1c878f72dc773f8eba465a62dd",
+      "commit": "8c41945acc93cfb4a9c801fba1c181112a664f20",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -15166,7 +15166,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-07"
+      "scanned_on": "2026-12-08"
     },
     "72649752": {
       "fingerprint": {
@@ -54250,14 +54250,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-07T14:44:45Z",
+        "pushed_at": "2026-12-08T14:52:46Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "f9f976b05230893ea3f888b779e3db4f8ba329b4",
+      "commit": "838f03f5ebf0f019d2e06fcc6688068012a64ff1",
       "metainfo": [
         {
           "path": "Ch01/SFEcompounding/Metainfo.txt",
@@ -54424,20 +54424,20 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-07"
+      "scanned_on": "2026-12-08"
     },
     "1487083314": {
       "fingerprint": {
         "id": 1487083314,
         "full_name": "QuantLet/TemperedStablePremiums",
-        "pushed_at": "2026-12-07T13:27:46Z",
+        "pushed_at": "2026-12-08T00:03:51Z",
         "default_branch": "main",
         "description": "Stable and tempered stable log-severity models for computing insurance premiums (Danish fire losses): McCulloch, Kogon-Williams, FFT, Monte Carlo, bootstrap",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "7fdad58d24355c79192274b351638b6243d0acf8",
+      "commit": "89618fd8181db8e986e4bd105cf4a8fc30535508",
       "metainfo": [
         {
           "path": "TSPbootstrap/Metainfo.txt",
@@ -54471,9 +54471,10 @@
         }
       ],
       "contributors": [
+        "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-07"
+      "scanned_on": "2026-12-08"
     }
   },
   "users": {
