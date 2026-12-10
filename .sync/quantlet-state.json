@@ -54250,7 +54250,7 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-09T10:26:08Z",
+        "pushed_at": "2026-12-10T13:42:05Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
@@ -54424,20 +54424,20 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-09"
+      "scanned_on": "2026-12-10"
     },
     "1487083314": {
       "fingerprint": {
         "id": 1487083314,
         "full_name": "QuantLet/TemperedStablePremiums",
-        "pushed_at": "2026-12-09T13:26:33Z",
+        "pushed_at": "2026-12-10T00:01:09Z",
         "default_branch": "main",
         "description": "Stable and tempered stable log-severity models for computing insurance premiums (Danish fire losses): McCulloch, Kogon-Williams, FFT, Monte Carlo, bootstrap",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "21ea208d274f2db28bcd58e7315e5cf9557b6932",
+      "commit": "95371cf5d86cbe552da64b1ade6f33488c37e8ab",
       "metainfo": [
         {
           "path": "TSPbenchmark/Metainfo.txt",
@@ -54484,20 +54484,20 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-09"
+      "scanned_on": "2026-12-10"
     },
     "1489604624": {
       "fingerprint": {
         "id": 1489604624,
         "full_name": "QuantLet/TransAlta_FinancialReport_Figure",
-        "pushed_at": "2026-12-09T08:30:06Z",
+        "pushed_at": "2026-12-10T00:01:19Z",
         "default_branch": "main",
         "description": null,
-        "language": null,
+        "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "ee9517bd942ae8f5c16c7a4ae448af99ca1ca030",
+      "commit": "c9f12868de13da590a1209b0319ccf3ee4e2df86",
       "metainfo": [
         {
           "path": "metainfo.txt",
@@ -54510,9 +54510,10 @@
         }
       ],
       "contributors": [
-        "Rainy1993"
+        "Rainy1993",
+        "StefanGam"
       ],
-      "scanned_on": "2026-12-09"
+      "scanned_on": "2026-12-10"
     }
   },
   "users": {
