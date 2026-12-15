@@ -13509,20 +13509,20 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-07T21:37:30Z",
+        "pushed_at": "2026-12-14T16:45:05Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "8c41945acc93cfb4a9c801fba1c181112a664f20",
+      "commit": "2ff0657c56c5f92b2d0860883c92c159010b9573",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEfgnacf",
-            "author": "Piotr Majer, Marius Sterling",
+            "author": "Piotr Majer, Marius Sterling\nAuthor[Python]: Wolfgang K. Härdle",
             "publishedin": "Statistics of Financial Markets",
             "description": "Produces plots and autocorrelation functions of fractional Gaussian noise with 2 different Hurst parameters."
           }
@@ -15166,7 +15166,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-08"
+      "scanned_on": "2026-12-15"
     },
     "72649752": {
       "fingerprint": {
@@ -54250,7 +54250,7 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-11T10:17:20Z",
+        "pushed_at": "2026-12-14T09:17:16Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
@@ -54424,7 +54424,7 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-11"
+      "scanned_on": "2026-12-15"
     },
     "1487083314": {
       "fingerprint": {
@@ -54514,6 +54514,24 @@
         "StefanGam"
       ],
       "scanned_on": "2026-12-10"
+    },
+    "1496159474": {
+      "fingerprint": {
+        "id": 1496159474,
+        "full_name": "QuantLet/US_MacroRelease_HPT_Analysis_Public",
+        "pushed_at": "2026-12-14T15:05:32Z",
+        "default_branch": "main",
+        "description": "Public replication package for Racing the News: Nanosecond Market Microstructure at Eurex and CME",
+        "language": "Python",
+        "license": null,
+        "archived": false
+      },
+      "commit": "8a344868e4b626720fd6cf138a66087f489ec9c7",
+      "metainfo": [],
+      "contributors": [
+        "rahu12t111"
+      ],
+      "scanned_on": "2026-12-15"
     }
   },
   "users": {

@@ -202,7 +202,7 @@ python3 scripts/sync_zenodo.py --write  # Refresh the generated feed
 ```
 
 <!-- BEGIN SOFTWARE -->
-47 software record(s).
+48 software record(s).
 
 | Software | Category | IRP | Language | Repository created | DOI |
 | --- | --- | --- | --- | --- | --- |
@@ -251,6 +251,7 @@ python3 scripts/sync_zenodo.py --write  # Refresh the generated feed
 | [STMS_Delta](https://github.com/QuantLet/Delta-Method) | QuantLet | 15 | Jupyter Notebook | 2026-09-24 | — |
 | [Electricity-Portfolio-Hedging](https://github.com/QuantLet/Electricity-Portfolio-Hedging) | QuantLet | 8 | Jupyter Notebook | 2026-10-01 | — |
 | [Polymarked](https://github.com/QuantLet/Polymarked) | QuantLet | 14 |  | 2026-11-04 | — |
+| [US_MacroRelease_HPT_Analysis_Public](https://github.com/QuantLet/US_MacroRelease_HPT_Analysis_Public) | QuantLet | 12 | Python | 2026-12-14 | — |
 | [Code and Data for Reinforcement Learning in Finance: From Current Practice to Standards and Frameworks](https://github.com/MSCA-DN-Digital-Finance/WP3_eXplainable_and_Fair_AI/tree/f84806bad3edebba538633870a57ce81eaf511e5/IRP1/Code/systematic_literature_review) | Other | 1 | Python | — | [10.5281/zenodo.17232554](https://doi.org/10.5281/zenodo.17232554) |
 | [MSCA-DN-Digital-Finance/stablecoin-onchain-data: DeFi hourly datasets data-2026-02-02](https://github.com/MSCA-DN-Digital-Finance/stablecoin-onchain-data) | Other | 14 |  | — | [10.5281/zenodo.18453290](https://doi.org/10.5281/zenodo.18453290) |
 <!-- END SOFTWARE -->
