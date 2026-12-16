@@ -863,6 +863,33 @@
       "license": "cc-by-4.0",
       "researcher_url": "https://orcid.org/0009-0004-5852-7582",
       "irp_titles": "Fair Algorithmic Design and Portfolio Optimization under Sustainability Concerns"
+    },
+    {
+      "id": "zenodo-25227958",
+      "irp_numbers": "16",
+      "researcher_names": "Jens Reil",
+      "title": "ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution - Extended Version",
+      "authors": "Kurpisz, Adam;Reil, Jens;Gomez, Lucia;Hadji Misheva, Branka",
+      "year": "2026",
+      "subjects": "Explainable AI;XAI;SHAP;ReSHAP;Feature Attribution;Feature Redundancy;Explainable Artificial Intelligence",
+      "summary": "This record contains the extended version of the paper “Resolving the Duplicate-Feature Paradox with ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution”, accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track. The paper introduces ReSHAP, a redundancy-aware generalization of Shapley attribution designed to address the duplicate-feature paradox in explainable artificial intelligence (XAI). ReSHAP redistributes feature interaction contributions through a recursive weighting mechanism, providing a formal guarantee of duplication-invariance under the assumptions of perfect feature duplication without requiring prior knowledge of feature partitions. This extended version combines the main conference manuscript with the complete supplementary material, providing a more comprehensive account of the theoretical foundations, methodological developments, and empirical evaluation of ReSHAP. In particular, it includes: Detailed mathematical proofs of the theoretical results and attribution properties. Additional illustrative examples of feature duplication and higher-order redundancy. Detailed dataset descriptions, experimental protocols, and model hyperparameters. Extended empirical comparisons with SHAP, PartitionSHAP, and WeightedSHAP across synthetic and real-world datasets. Additional cross-dataset results and correlation sweep analyses. Theoretical computational complexity analysis and empirical runtime comparisons. The extended version provides additional transparency and supports the reproducibility of the theoretical and empirical findings presented in the conference publication. Code and reproducibility materials: Zenodo: https://doi.org/10.5281/zenodo.25197534 GitHub: https://github.com/MSCA-DN-Digital-Finance/WP3_eXplainable_and_Fair_AI/tree/main/IRP16/Papers/Resolving%20the%20Duplicate-Feature%20Paradox%20with%20ReSHAP:%20A%20Redundancy-Weighted%20Generalization%20of%20Shapley%20Attribution/Code Funding acknowledgment: This research was partially supported by the Marie Skłodowska-Curie Actions under the European Union’s Horizon Europe research and innovation programme through the Industrial Doctoral Network on Digital Finance (DIGITAL), Grant Agreement No. 101119635.",
+      "link": "https://zenodo.org/records/25227959",
+      "code_url": "",
+      "data_url": "",
+      "last_updated": "2026-12-15",
+      "provenance": "Zenodo community digitalfinance: https://zenodo.org/records/25227959. Source metadata modified: 2026-12-15T08:07:45.959009+00:00. Candidate/IRP identities matched by ORCID or exact full name against the shared people dictionary.",
+      "type": "other",
+      "venue": "",
+      "doi": "10.5281/zenodo.25227959",
+      "preprint_url": "",
+      "publication_date": "2026-12-15",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "access": "open-access",
+      "license": "cc-by-4.0",
+      "researcher_url": "https://orcid.org/0009-0008-0240-5702",
+      "irp_titles": "Investigating the utility of classical XAI methods in financial time series"
     }
   ],
   "working_papers": [
