@@ -47286,14 +47286,14 @@
       "fingerprint": {
         "id": 1137415271,
         "full_name": "QuantLet/onchain-insights",
-        "pushed_at": "2026-12-01T09:51:43Z",
+        "pushed_at": "2026-12-16T00:01:14Z",
         "default_branch": "main",
         "description": "Data collection and analysis for onchain liquidity reserves for stablecoin pairs",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "a3786efc10ef94c5eaff37f8d0beb5e36c276575",
+      "commit": "594316058c682465be288d72b336e93dac166d47",
       "metainfo": [
         {
           "path": "1. USDE binance depeg/Metainfo.txt",
@@ -47431,6 +47431,96 @@
             "publishedin": "Onchain Insights : a study of Decentralized finance metrics for stablecoin depeg risk",
             "description": "This study focuses on the study of the extensive open-access data available on the blockchain, and its use to predict"
           }
+        },
+        {
+          "path": "Paper/Figure_1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 1",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "positions_snapshot_20260406.csv, recorded_curve_snapshot_20260406.csv, pool_gaps_2025q1.csv",
+            "description": "Compares liquidity near parity in Curve 3pool and Uniswap V3: StableSwap liquidity density across amplification parameters A, individual Uniswap V3"
+          }
+        },
+        {
+          "path": "Paper/Figure_2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 2",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "net_swap_flows_2025q1.csv, liquidity_snapshot_20260406.csv",
+            "description": "Plots hourly trailing 24-hour net USDC swap flows in the Uniswap V3 0.01% USDC-USDT pool during Q1 2025 and directional"
+          }
+        },
+        {
+          "path": "Paper/Figure_3/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 3",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "curve_snapshot_20260309.csv, gegenbauer_scores_2025_2026.csv, snapshot_scores_20260309.csv",
+            "description": "Displays the observed peg-centered log-liquidity curve, its degree-7 Gegenbauer reconstruction (alpha = 0.1), and residual on 9 March 2026 16:00"
+          }
+        },
+        {
+          "path": "Paper/Figure_4/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 4",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "pit_var_es_seed_bands.csv",
+            "description": "Reports horizon-averaged probabilistic calibration diagnostics for the Sparse Covariate Quantile Forecaster (SCQF) across six training seeds with 95% joint seed-and-time"
+          }
+        },
+        {
+          "path": "Paper/Figure_5/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 5",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "value_curves_summary.csv, simple_cost_loss_weights.csv",
+            "description": "Plots economic net-benefit early-warning decision curves V(r) for 15-basis-point depeg warnings over 2024 cross-validation and the 2025-2026 holdout across cost-loss"
+          }
+        },
+        {
+          "path": "Paper/Figure_6/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 6",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "scqf_ablation_stress.csv",
+            "description": "Compares percentage changes in CRPS, twCRPS, and 1%/99% quantile losses relative to full SCQF across feature-set and probabilistic-head ablations in"
+          }
+        },
+        {
+          "path": "Paper/Figure_7/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 7",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "liquidity_heatmaps_demeaned.npz",
+            "description": "Visualizes the temporal evolution of demeaned peg-centered and price-centered log-liquidity curves over a normalized +-50 tick window in the Uniswap"
+          }
+        },
+        {
+          "path": "Paper/Figure_8/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 8",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "rolling_fpca_summary.npz",
+            "description": "Shows rolling functional principal component analysis (FPCA) eigenvalue decay and cumulative proportion of variance explained (K = 3..7) for peg-centered"
+          }
+        },
+        {
+          "path": "Paper/Figure_9/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 9",
+            "author": "Owen Chaffard",
+            "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
+            "datafile": "standardized_residuals.npz",
+            "description": "Displays standardized residual QQ-plots of AutoARIMA and GARCH(1,1) models fitted to hourly USDC-USDT peg deviations against Gaussian and Student's t"
+          }
         }
       ],
       "contributors": [
@@ -47439,7 +47529,7 @@
         "ochaff",
         "ochaffard"
       ],
-      "scanned_on": "2026-12-02"
+      "scanned_on": "2026-12-16"
     },
     "1146941736": {
       "fingerprint": {
@@ -54172,7 +54262,7 @@
       "fingerprint": {
         "id": 1471643843,
         "full_name": "QuantLet/spatial_crypto",
-        "pushed_at": "2026-11-26T00:05:12Z",
+        "pushed_at": "2026-12-16T00:04:58Z",
         "default_branch": "main",
         "description": "Project to apply Spatial Econometric Models, namely Spatial ARCH/Spatial GARCH to non-spatial financial data like cryptocurrencies.",
         "language": "R",
@@ -54185,12 +54275,12 @@
         },
         "archived": false
       },
-      "commit": "f1c31176e8a04ec668d9b460387cb80e7cac4d11",
+      "commit": "5832d4ba73e2259c0208f4830104ef959a618322",
       "metainfo": [
         {
-          "path": "NARCH_data/Metainfo.txt",
+          "path": "SARCH_data/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "NARCH_data",
+            "nameofquantlet": "SARCH_data",
             "author": "Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto",
             "publishedin": "Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models",
             "datafile": "market_cap_top_100.csv, prices_top_100.csv, volumes_top_100.csv",
@@ -54198,9 +54288,9 @@
           }
         },
         {
-          "path": "NARCH_diagnostics/Metainfo.txt",
+          "path": "SARCH_diagnostics/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "NARCH_diagnostics",
+            "nameofquantlet": "SARCH_diagnostics",
             "author": "Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto",
             "publishedin": "Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models",
             "datafile": "returns_prices.csv, returns_volumes.csv",
@@ -54208,9 +54298,9 @@
           }
         },
         {
-          "path": "NARCH_estimation/Metainfo.txt",
+          "path": "SARCH_estimation/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "NARCH_estimation",
+            "nameofquantlet": "SARCH_estimation",
             "author": "Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto",
             "publishedin": "Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models",
             "datafile": "returns_prices.csv, returns_volumes.csv",
@@ -54218,9 +54308,9 @@
           }
         },
         {
-          "path": "NARCH_meanfilter/Metainfo.txt",
+          "path": "SARCH_meanfilter/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "NARCH_meanfilter",
+            "nameofquantlet": "SARCH_meanfilter",
             "author": "Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto",
             "publishedin": "Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models",
             "datafile": "returns_prices.csv, returns_volumes.csv",
@@ -54228,9 +54318,9 @@
           }
         },
         {
-          "path": "NARCH_weights/Metainfo.txt",
+          "path": "SARCH_weights/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "NARCH_weights",
+            "nameofquantlet": "SARCH_weights",
             "author": "Mihai-Adrian Achim, Stefana Belbe, Codruta Mare, Philipp Otto",
             "publishedin": "Spatial Effects and Uncertainty in Cryptocurrencies: the case of Network ARCH Models",
             "datafile": "returns_prices.csv, returns_volumes.csv",
@@ -54244,7 +54334,7 @@
         "joakpoker",
         "stefanacioban"
       ],
-      "scanned_on": "2026-11-26"
+      "scanned_on": "2026-12-16"
     },
     "1485092004": {
       "fingerprint": {
