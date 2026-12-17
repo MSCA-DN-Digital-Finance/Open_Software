@@ -47286,14 +47286,14 @@
       "fingerprint": {
         "id": 1137415271,
         "full_name": "QuantLet/onchain-insights",
-        "pushed_at": "2026-12-16T00:01:14Z",
+        "pushed_at": "2026-12-17T12:41:08Z",
         "default_branch": "main",
         "description": "Data collection and analysis for onchain liquidity reserves for stablecoin pairs",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "594316058c682465be288d72b336e93dac166d47",
+      "commit": "a913fe4080d81c64854026491574b65fecf80610",
       "metainfo": [
         {
           "path": "1. USDE binance depeg/Metainfo.txt",
@@ -47448,8 +47448,8 @@
             "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 2",
             "author": "Owen Chaffard",
             "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
-            "datafile": "net_swap_flows_2025q1.csv, liquidity_snapshot_20260406.csv",
-            "description": "Plots hourly trailing 24-hour net USDC swap flows in the Uniswap V3 0.01% USDC-USDT pool during Q1 2025 and directional"
+            "datafile": "liquidity_snapshot_20251011.csv, liquidity_snapshot_20251109.csv",
+            "description": "Compares global (+/-50 ticks) and local (+/-5 ticks, with 3-tick slopes) directional swap-size impact curves Q_t^+(m) and Q_t^-(m) in the"
           }
         },
         {
@@ -47529,7 +47529,7 @@
         "ochaff",
         "ochaffard"
       ],
-      "scanned_on": "2026-12-16"
+      "scanned_on": "2026-12-17"
     },
     "1146941736": {
       "fingerprint": {
