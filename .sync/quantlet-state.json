@@ -47286,14 +47286,14 @@
       "fingerprint": {
         "id": 1137415271,
         "full_name": "QuantLet/onchain-insights",
-        "pushed_at": "2026-12-17T12:41:08Z",
+        "pushed_at": "2026-12-18T09:56:37Z",
         "default_branch": "main",
         "description": "Data collection and analysis for onchain liquidity reserves for stablecoin pairs",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "a913fe4080d81c64854026491574b65fecf80610",
+      "commit": "1fb10e60f5abc7242ec698486e1fcbbfc9e380cd",
       "metainfo": [
         {
           "path": "1. USDE binance depeg/Metainfo.txt",
@@ -47508,8 +47508,8 @@
             "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 8",
             "author": "Owen Chaffard",
             "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
-            "datafile": "rolling_fpca_summary.npz",
-            "description": "Shows rolling functional principal component analysis (FPCA) eigenvalue decay and cumulative proportion of variance explained (K = 3..7) for peg-centered"
+            "datafile": "lp_exact_widths_1_50.csv, rolling_meff_bic_unclipped.csv",
+            "description": "Shows the spatial low-pass filtering effect of the degree-7 Gegenbauer projection on pre-holdout empirical LP position widths (raw liquidity density"
           }
         },
         {
@@ -47529,7 +47529,7 @@
         "ochaff",
         "ochaffard"
       ],
-      "scanned_on": "2026-12-17"
+      "scanned_on": "2026-12-18"
     },
     "1146941736": {
       "fingerprint": {
