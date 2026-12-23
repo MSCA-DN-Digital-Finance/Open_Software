@@ -13509,14 +13509,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-14T16:45:05Z",
+        "pushed_at": "2026-12-23T10:10:28Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "2ff0657c56c5f92b2d0860883c92c159010b9573",
+      "commit": "ec4869807c20b76084bf40db3ea84b3b9de46766",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -15052,6 +15052,15 @@
           }
         },
         {
+          "path": "SFE_long_memory/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFE_long_memory",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets, sixth edition, Chapter 14",
+            "description": "Compares long memory in daily returns, absolute returns, squared returns and five-session volatility for four equity indices from January 2005"
+          }
+        },
+        {
           "path": "SFEdynCop2dim/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEdynCop2dim",
@@ -15094,6 +15103,15 @@
             "author": "Awdesch Melzer\nAuthor[Matlab]:\nWolfgang K. Haerdle\nSubmitted[Matlab]: Wed, December 23 2009 by Lasse Groth\nInput[Matlab]:\nParams: n (sample size), a (the multiplier), b (the increment), M (the modulus), seed",
             "publishedin": "Statistics of Financial Markets",
             "description": "Generates pseudo-random uniform numbers and shows hyperplane pairs of the generate numbers"
+          }
+        },
+        {
+          "path": "SFErealizedTests/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFErealizedTests",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Compare the reported ADF and KPSS statistics for daily realized kernel estimates from 2006–2009. The CSV transcribes the statistics and"
           }
         },
         {
@@ -15166,7 +15184,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-15"
+      "scanned_on": "2026-12-23"
     },
     "72649752": {
       "fingerprint": {
@@ -17229,14 +17247,14 @@
       "fingerprint": {
         "id": 74416623,
         "full_name": "QuantLet/SFS",
-        "pushed_at": "2026-10-20T22:18:03Z",
+        "pushed_at": "2026-12-22T21:35:16Z",
         "default_branch": "master",
         "description": "Quantnet: SFS quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "cdfe4f164dbeaa776e8cef237b9d3e5433d0cb5c",
+      "commit": "6a11786fd2f9c12257523937932071dce83fbd22",
       "metainfo": [
         {
           "path": "QID-1322-SFSautoparcorr/Metainfo.txt",
@@ -17761,7 +17779,7 @@
         "haerdle",
         "lborke"
       ],
-      "scanned_on": "2026-11-13"
+      "scanned_on": "2026-12-23"
     },
     "74666070": {
       "fingerprint": {
@@ -54340,15 +54358,25 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-14T09:17:16Z",
+        "pushed_at": "2026-12-23T08:34:33Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "838f03f5ebf0f019d2e06fcc6688068012a64ff1",
+      "commit": "c475b1f106f269e0c68fabfb748ab35e84b2b912",
       "metainfo": [
+        {
+          "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbtcStraddle",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Long at-the-money straddle on one bitcoin from 2026-08-27 to 2026-11-25, priced like the Amazon straddle of Chapter 1. Computes Black-Scholes"
+          }
+        },
         {
           "path": "Ch01/SFEcompounding/Metainfo.txt",
           "fields": {
@@ -54410,6 +54438,16 @@
           }
         },
         {
+          "path": "Ch02/SFEbtcPutCall/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbtcPutCall",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Checks put-call parity and computes the forward price for the 90-day European options on bitcoin of Chapter 1, written on"
+          }
+        },
+        {
           "path": "Ch02/SFEexerput/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEexerput",
@@ -54447,6 +54485,16 @@
             "publishedin": "Statistics of Financial Markets",
             "datafile": "observations.csv",
             "description": "Shows the binomial distribution of the number of up moves in a 90-step Cox-Ross-Rubinstein tree for Amazon and its normal"
+          }
+        },
+        {
+          "path": "Ch03/SFEbtcReturnMoments/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbtcReturnMoments",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Estimates mean, volatility, skewness and kurtosis of daily bitcoin log returns from 2 January 2019 to 25 November 2026, counts"
           }
         },
         {
@@ -54508,13 +54556,622 @@
             "datafile": "observations.csv",
             "description": "Computes the standard deviation, annual volatility, skewness and kurtosis of monthly DAX log returns from January 2006 to November 2026"
           }
+        },
+        {
+          "path": "Ch04/SFEBinomp/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEBinomp",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates three paths of length 100 of an ordinary random walk for p = 0.5, 0.4 and 0.6 and draws"
+          }
+        },
+        {
+          "path": "Ch04/SFETrinomp/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFETrinomp",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates five paths of length 100 of a trinomial process with u = d = 1 and p = q"
+          }
+        },
+        {
+          "path": "Ch04/SFEbinomv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbinomv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Compares the logarithm of the probabilities of a symmetric ordinary random walk after 100 steps with the log density of"
+          }
+        },
+        {
+          "path": "Ch04/SFEgeomWalk/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgeomWalk",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Reads the 90-step Amazon tree of Chapter 3 as a geometric binomial random walk: the up probability that keeps the"
+          }
+        },
+        {
+          "path": "Ch04/SFEupDownWalk/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEupDownWalk",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Turns the signs of daily S&P 500 and bitcoin returns into an ordinary random walk (up days minus down days),"
+          }
+        },
+        {
+          "path": "Ch04/SFEvarianceRatio/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvarianceRatio",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Checks whether the variance of log prices grows linearly in time: variance ratios VR(k), k = 1 to 20, with"
+          }
+        },
+        {
+          "path": "Ch05/SFEGBMProcess/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEGBMProcess",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates a path of geometric Brownian motion with mu = 0.05 and sigma = 0.2 from its exact solution and"
+          }
+        },
+        {
+          "path": "Ch05/SFELogNormal/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFELogNormal",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Compares the standard normal density with the lognormal density of exp(Z), Z ~ N(0, 1), including the factor 1/x of"
+          }
+        },
+        {
+          "path": "Ch05/SFESimCIR/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFESimCIR",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates a path of the Cox-Ingersoll-Ross process with alpha = 5, mu = 1 and sigma = 0.2 by the"
+          }
+        },
+        {
+          "path": "Ch05/SFEWienerProcess/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEWienerProcess",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates three paths of a standard Wiener process on [0, 1] with 1 000 normal increments, draws the band 0"
+          }
+        },
+        {
+          "path": "Ch05/SFEitoDrift/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEitoDrift",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Estimates the drift mu, the median growth rate mu - sigma^2/2 and the volatility of the S&P 500 (30 December"
+          }
+        },
+        {
+          "path": "Ch05/SFEquadVariation/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEquadVariation",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Computes the realised quadratic variation of the log S&P 500 in each calendar year 2017 to 2026 from daily, weekly"
+          }
+        },
+        {
+          "path": "Ch05/SFEvixOU/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvixOU",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "datafile": "observations.csv",
+            "description": "Fits Ornstein-Uhlenbeck and Cox-Ingersoll-Ross dynamics to the daily VIX from 30 December 2016 to 25 November 2026, reports speed of"
+          }
+        },
+        {
+          "path": "Ch05/SFEwienerdens/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEwienerdens",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulates a Wiener path up to s = 0.6 and shows the conditional density of W_1 given W_s = x,"
+          }
+        },
+        {
+          "path": "Ch06/SFEBSCopt1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEBSCopt1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Black-Scholes price of a European call (S = 230, K = 210, tau = 0.5, r = 0.04545, sigma ="
+          }
+        },
+        {
+          "path": "Ch06/SFEBSCopt2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEBSCopt2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Black-Scholes value of the call on 100 000 shares sold by the bank in the hedging example (S = 98,"
+          }
+        },
+        {
+          "path": "Ch06/SFENormalApprox/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFENormalApprox",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Four approximations of the standard normal cdf (Abramowitz-Stegun 26.2.16 and 26.2.17, a rational approximation and the Taylor series) compared with"
+          }
+        },
+        {
+          "path": "Ch06/SFEVolSurfPlot/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVolSurfPlot",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Implied volatility smiles of out-of-the-money bitcoin options on Deribit for five expiries, snapshot of 12 December 2026, 14:07 UTC."
+          }
+        },
+        {
+          "path": "Ch06/SFEbmuller/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbmuller",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Box-Muller method: 2 000 pairs of independent standard normal variables from pairs of uniforms."
+          }
+        },
+        {
+          "path": "Ch06/SFEbsbm/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbsbm",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Black-Scholes value of the Chapter 1 Amazon call (K = 255 USD, 27 August to 25 November 2026) along the"
+          }
+        },
+        {
+          "path": "Ch06/SFEbsprices/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbsprices",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Black-Scholes prices of a European call with K = 100 and r = 0.05 as functions of the stock price"
+          }
+        },
+        {
+          "path": "Ch06/SFEdelta/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdelta",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Delta of a European call as a function of the stock price and the time to maturity (K = 100,"
+          }
+        },
+        {
+          "path": "Ch06/SFEfibonacci/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfibonacci",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Lagged Fibonacci generator U_i = U_{i-17} - U_{i-5} mod 1, seeded by a linear congruential generator, and the scatterplot of"
+          }
+        },
+        {
+          "path": "Ch06/SFEgamma/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgamma",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Gamma of a European call as a function of the stock price and the time to maturity (K = 100,"
+          }
+        },
+        {
+          "path": "Ch06/SFEhedgeSim/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEhedgeSim",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo study (10 000 paths) of the stop-loss and delta-hedging strategies for a written call: standard deviation of the"
+          }
+        },
+        {
+          "path": "Ch06/SFEhistImpliedVol/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEhistImpliedVol",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Implied volatility (VIX) against the 21-day historical volatility of the S&P 500, 2017 to 2026, the variance risk premium and"
+          }
+        },
+        {
+          "path": "Ch06/SFErandu/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFErandu",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "RANDU generator N_i = 65539 N_{i-1} mod 2^31: consecutive triples lie on 15 planes 9 U_{i-2} - 6 U_{i-1} +"
+          }
+        },
+        {
+          "path": "Ch06/SFErangen1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFErangen1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Linear congruential generator N_i = 2 N_{i-1} mod 11: the pairs (U_{i-1}, U_i) lie on two parallel lines."
+          }
+        },
+        {
+          "path": "Ch06/SFErangen2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFErangen2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Linear congruential generator N_i = 1229 N_{i-1} mod 2048: the pairs (U_{i-1}, U_i) lie on five parallel lines and the"
+          }
+        },
+        {
+          "path": "Ch06/SFErealizedVol/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFErealizedVol",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Daily realised volatility of bitcoin from 5-minute BTC/USDT returns on Binance, 28 August to 25 November 2026, compared with daily"
+          }
+        },
+        {
+          "path": "Ch06/SFEtheta/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtheta",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theta of a European call as a function of the stock price and the time to maturity (K = 100,"
+          }
+        },
+        {
+          "path": "Ch06/SFEvanna/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvanna",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Vanna (derivative of vega with respect to the stock price) of a European call as a function of the stock"
+          }
+        },
+        {
+          "path": "Ch06/SFEvega/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvega",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Vega of a European call as a function of the stock price and the time to maturity (K = 100,"
+          }
+        },
+        {
+          "path": "Ch06/SFEvolga/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolga",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Volga (second derivative with respect to volatility) of a European call as a function of the stock price and the"
+          }
+        },
+        {
+          "path": "Ch06/SFEweekendVol/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEweekendVol",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Standard deviation of daily log returns by weekday: the Friday-to-Monday S&P 500 return against one-day returns, and bitcoin weekend against"
+          }
+        },
+        {
+          "path": "Ch07/SFEbinomConv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbinomConv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Convergence of binomial call prices to the Black-Scholes price: the textbook call (Table 7.2) and the Amazon and bitcoin calls"
+          }
+        },
+        {
+          "path": "Ch07/SFEbitreeCDiv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbitreeCDiv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Cox-Ross-Rubinstein trees for European calls: the textbook call without dividends (S0 = 230, K = 210, five steps, Table 7.1)"
+          }
+        },
+        {
+          "path": "Ch07/SFEbitreeFDiv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbitreeFDiv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Binomial tree for a European call with two fixed cash dividends, built for the random component of the stock price"
+          }
+        },
+        {
+          "path": "Ch07/SFEbitreePDiv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbitreePDiv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Binomial tree for a European call when a dividend of 1% of the stock price is paid at t* ="
+          }
+        },
+        {
+          "path": "Ch07/SFEdivPfizer/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdivPfizer",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "European call on Pfizer, 27 August to 25 November 2026, with the 0.43 USD dividend that went ex on 6"
+          }
+        },
+        {
+          "path": "Ch08/SFEamerCall/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEamerCall",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "European and American calls without dividend (b = r) and with a continuous dividend yield of 5% (b < r)"
+          }
+        },
+        {
+          "path": "Ch08/SFEamerEuro/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEamerEuro",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "European and American call and put on the euro, 27 August to 25 November 2026 (b = r - d"
+          }
+        },
+        {
+          "path": "Ch08/SFEamerPfizer/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEamerPfizer",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "European and American call and put on Pfizer, 27 August to 25 November 2026, with the 0.43 USD dividend that"
+          }
+        },
+        {
+          "path": "Ch08/SFEamerPut/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEamerPut",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "European and American put on Amazon, 27 August 2026, strike 255 USD, expiry 25 November 2026: put values against the"
+          }
+        },
+        {
+          "path": "Ch08/SFEamznPut/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEamznPut",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "American put on Amazon along the observed share price, 27 August to 25 November 2026: critical price S**(t) for the"
+          }
+        },
+        {
+          "path": "Ch08/SFEexerBoundary/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEexerBoundary",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Early exercise boundary S*(t) of an American call on an asset with a continuous dividend yield of 5% (textbook call"
+          }
+        },
+        {
+          "path": "Ch08/SFEtriTree/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtriTree",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Trinomial trees a.) and b.) of Section 8.2 for the textbook call and put (S0 = 230, K = 210,"
+          }
+        },
+        {
+          "path": "Ch08/SFEtrinomScheme/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtrinomScheme",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "One step of the trinomial model: the three possible price movements with probabilities p1, p2, p3 (Figure 8.4)."
+          }
+        },
+        {
+          "path": "Ch09/SFEbasketDAX/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbasketDAX",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "At-the-money basket call on SAP, Siemens and BASF, 27 August to 25 November 2026: Monte Carlo of the three-dimensional geometric"
+          }
+        },
+        {
+          "path": "Ch09/SFEcompoundTree/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcompoundTree",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Call on a call in the Cox-Ross-Rubinstein tree (Tables 9.1-9.3, S0 = 230, sigma = 0.25, r = 0.04545, K2"
+          }
+        },
+        {
+          "path": "Ch09/SFEdaxPathDependent/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdaxPathDependent",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Asian (fixed and average strike, geometric control variate), lookback (continuous and daily monitoring), cliquet and chooser options on the DAX"
+          }
+        },
+        {
+          "path": "Ch09/SFEdaxTurbo/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdaxTurbo",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Four DAX turbo certificates (down-and-out calls and up-and-out puts with barrier = strike, ratio 0.01), 27 August to 25 November"
+          }
+        },
+        {
+          "path": "Ch09/SFEdownAndOut/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdownAndOut",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Two simulated asset paths with a knock-out barrier (Figure 9.2), and continuous against daily monitoring of the DAX turbo long"
+          }
+        },
+        {
+          "path": "Ch10/SFECIRmle/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFECIRmle",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Conditional least squares and maximum likelihood estimation of the CIR model for the 3-month US Treasury bill rate, 1998-2026, with"
+          }
+        },
+        {
+          "path": "Ch10/SFEcapvplot/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcapvplot",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Calibration of the abcd instantaneous volatility of the LIBOR market model to historical caplet volatilities from the US Treasury curve,"
+          }
+        },
+        {
+          "path": "Ch10/SFEcir/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcir",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Term structure of the CIR model for a = b = sigma = 0.1 and r = 0.02, 0.05, 0.15;"
+          }
+        },
+        {
+          "path": "Ch10/SFEcirPricing/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcirPricing",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Zero-coupon bond prices and yields of the estimated CIR model on 27 August 2026 against the US Treasury zero curve"
+          }
+        },
+        {
+          "path": "Ch10/SFEsimCIR/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEsimCIR",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Observed 3-month Treasury bill rate and three CIR paths simulated with the exact transition and the estimated parameters (Figure 10.3)."
+          }
+        },
+        {
+          "path": "Ch10/SFEswapCurve/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEswapCurve",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Discount factors, one-year forward rates, par swap rates and receiver swap values from the US Treasury zero curve on 27"
+          }
+        },
+        {
+          "path": "Ch10/SFEusycplot/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEusycplot",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Zero-coupon US Treasury yield curves on 4 January 2021, 3 July 2023 and 27 August 2026: steep, inverted and upward"
+          }
+        },
+        {
+          "path": "Ch11/SFEAdfKpss/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEAdfKpss",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "ADF and KPSS tests for log index values and log stock prices of the DAX, the FTSE 100 and 40"
+          }
+        },
+        {
+          "path": "Ch11/SFEReturns/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEReturns",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Stylised facts of daily log returns of the DAX, the FTSE 100 and 40 German and British stocks, 2016-2026: first"
+          }
+        },
+        {
+          "path": "Ch11/SFEacfar1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEacfar1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical autocorrelation function alpha^tau of AR(1) processes and sample ACF of simulated paths for alpha = 0.5, 0.99, -0.5 (Figure"
+          }
+        },
+        {
+          "path": "Ch11/SFEadfSimu/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEadfSimu",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo size and power of the augmented Dickey-Fuller test under MA(1) errors, n = 100, 5000 replications (Table 11.4)."
+          }
+        },
+        {
+          "path": "Ch11/SFEcir/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcir",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Falling, humped and rising term structure curves of the Cox-Ingersoll-Ross model for a = b = sigma = 0.1 and"
+          }
+        },
+        {
+          "path": "Ch11/SFEtimewr/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtimewr",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulated white noise, random walk and AR(1) process with alpha = 0.9 (Figure 11.1)."
+          }
+        },
+        {
+          "path": "Ch11/SFEvarianceRatio/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvarianceRatio",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Variance ratio test of Lo and MacKinlay with the statistic for i.i.d. increments and the heteroscedasticity-robust statistic for the DAX,"
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-15"
+      "scanned_on": "2026-12-23"
     },
     "1487083314": {
       "fingerprint": {
