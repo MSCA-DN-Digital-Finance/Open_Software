@@ -3302,14 +3302,14 @@
       "fingerprint": {
         "id": 47378199,
         "full_name": "QuantLet/SFE_class_2015",
-        "pushed_at": "2026-10-20T03:26:32Z",
+        "pushed_at": "2026-12-24T00:00:09Z",
         "default_branch": "master",
         "description": "Code contributed by students in the SFE class WS 2015/2016",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "5a5a0546fa15ae2c53fd9b31a004b3b123bd31b5",
+      "commit": "3e2f11417691fb43f498a55e965846084ae15519",
       "metainfo": [
         {
           "path": "SFEAP3D/metainfo.txt",
@@ -3517,11 +3517,12 @@
         "Tdi240",
         "YaaQ",
         "bagutzu",
+        "haerdle",
         "lborke",
         "rahu12t111",
         "sabineschaller"
       ],
-      "scanned_on": "2026-11-13"
+      "scanned_on": "2026-12-24"
     },
     "47557760": {
       "fingerprint": {
@@ -13509,14 +13510,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-23T10:10:28Z",
+        "pushed_at": "2026-12-23T16:22:03Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "ec4869807c20b76084bf40db3ea84b3b9de46766",
+      "commit": "521098844cc3487507cc35892b21e6f4d764a0a7",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -15184,7 +15185,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-23"
+      "scanned_on": "2026-12-24"
     },
     "72649752": {
       "fingerprint": {
@@ -17247,14 +17248,14 @@
       "fingerprint": {
         "id": 74416623,
         "full_name": "QuantLet/SFS",
-        "pushed_at": "2026-12-22T21:35:16Z",
+        "pushed_at": "2026-12-23T16:22:08Z",
         "default_branch": "master",
         "description": "Quantnet: SFS quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "6a11786fd2f9c12257523937932071dce83fbd22",
+      "commit": "b3773b692ad9d35134a8c5e9653942edde7e1795",
       "metainfo": [
         {
           "path": "QID-1322-SFSautoparcorr/Metainfo.txt",
@@ -17779,7 +17780,7 @@
         "haerdle",
         "lborke"
       ],
-      "scanned_on": "2026-12-23"
+      "scanned_on": "2026-12-24"
     },
     "74666070": {
       "fingerprint": {
@@ -54358,14 +54359,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-23T08:34:33Z",
+        "pushed_at": "2026-12-24T10:14:13Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "c475b1f106f269e0c68fabfb748ab35e84b2b912",
+      "commit": "616734ddb1e5500c1a791872c04284dc2e5857dc",
       "metainfo": [
         {
           "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
@@ -55165,13 +55166,463 @@
             "publishedin": "Statistics of Financial Markets",
             "description": "Variance ratio test of Lo and MacKinlay with the statistic for i.i.d. increments and the heteroscedasticity-robust statistic for the DAX,"
           }
+        },
+        {
+          "path": "Ch12/SFEacfar1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEacfar1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample autocorrelation function of AR(1) processes with alpha = 0.9 and -0.9 (Figure 12.3)."
+          }
+        },
+        {
+          "path": "Ch12/SFEacfar2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEacfar2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample autocorrelation function of four AR(2) processes (Figure 12.4)."
+          }
+        },
+        {
+          "path": "Ch12/SFEacfma1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEacfma1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample autocorrelation function of MA(1) processes with beta = 0.5 and -0.5 (Figure 12.1)."
+          }
+        },
+        {
+          "path": "Ch12/SFEacfma2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEacfma2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample autocorrelation function of four MA(2) processes (Figure 12.2)."
+          }
+        },
+        {
+          "path": "Ch12/SFEarimaFit/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEarimaFit",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Order selection with AIC and BIC and residual diagnostics of ARMA models for DAX returns and the log VIX (Table"
+          }
+        },
+        {
+          "path": "Ch12/SFEarimaForecast/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEarimaForecast",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Rolling-origin AR forecasts of DAX returns and the log VIX against zero and no-change benchmarks (Table 12.4, Figure 12.10)."
+          }
+        },
+        {
+          "path": "Ch12/SFElikma1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElikma1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Exact and conditional log-likelihood functions of an MA(1) process with beta = 0.5, n = 10 and n = 20"
+          }
+        },
+        {
+          "path": "Ch12/SFEmaEstimators/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEmaEstimators",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Bias and RMSE of the Yule-Walker, conditional and exact maximum likelihood estimators of an MA(1) parameter (Table 12.2)."
+          }
+        },
+        {
+          "path": "Ch12/SFEpacfar2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEpacfar2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample partial autocorrelation function of four AR(2) processes (Figure 12.5)."
+          }
+        },
+        {
+          "path": "Ch12/SFEpacfma2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEpacfma2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Theoretical and sample partial autocorrelation function of four MA(2) processes (Figure 12.6)."
+          }
+        },
+        {
+          "path": "Ch12/SFEplotma1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEplotma1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Two realisations of an MA(1) process with beta = 0.5, n = 10 and n = 20 (Figure 12.7)."
+          }
+        },
+        {
+          "path": "Ch12/SFEportmanteau/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEportmanteau",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Size of the Box-Pierce, Ljung-Box and heteroscedasticity-robust portmanteau tests for i.i.d. and GARCH white noise (Table 12.1)."
+          }
+        },
+        {
+          "path": "Ch13/SFEarch1qml/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEarch1qml",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo study of the QML estimator of an ARCH(1) model with alpha = 0.9 (Table 13.3)."
+          }
+        },
+        {
+          "path": "Ch13/SFEcogarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcogarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulation, filtering and pseudo maximum likelihood estimation of a COGARCH(1,1) process at irregular times (Figure 13.14, Table 13.9)."
+          }
+        },
+        {
+          "path": "Ch13/SFEgarchest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgarchest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "AR(1) models with GARCH, TGARCH and EGARCH errors and news impact curves for DAX and FTSE 100 returns (Table 13.4,"
+          }
+        },
+        {
+          "path": "Ch13/SFEharRV/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEharRV",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "HAR regressions with realised variances from 5-minute bitcoin prices against GARCH models of daily returns (Table 13.6)."
+          }
+        },
+        {
+          "path": "Ch13/SFEigarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEigarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Rolling GARCH(1,1) estimates and long-horizon variance forecasts for the DAX since 2005, and the effect of a structural break on"
+          }
+        },
+        {
+          "path": "Ch13/SFEkurgarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEkurgarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Contour lines of the kurtosis of a GARCH(1,1) process with normal innovations (Figure 13.6)."
+          }
+        },
+        {
+          "path": "Ch13/SFElikarch1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElikarch1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Conditional log-likelihood of 20 generated ARCH(1) processes for n = 100 and n = 1000 (Figure 13.5)."
+          }
+        },
+        {
+          "path": "Ch13/SFElikgarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElikgarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Contour lines and profile of the log-likelihood of a generated GARCH(1,1) process (Figure 13.7)."
+          }
+        },
+        {
+          "path": "Ch13/SFElshill/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElshill",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Least squares and Hill estimators of the tail index for two indices and 40 German and British stocks (Tables 13.1"
+          }
+        },
+        {
+          "path": "Ch13/SFEmvol01/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEmvol01",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Descriptive statistics of DAX and FTSE 100 returns on common trading days (Table 13.7)."
+          }
+        },
+        {
+          "path": "Ch13/SFEmvol02/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEmvol02",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "BEKK, CCC and DCC models for DAX and FTSE 100 returns (Table 13.8, Figures 13.11 and 13.12)."
+          }
+        },
+        {
+          "path": "Ch13/SFEmvol03/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEmvol03",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulated variances and covariance of a bivariate BEKK model and of two independent GARCH processes (Figure 13.13)."
+          }
+        },
+        {
+          "path": "Ch13/SFEtail/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtail",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Largest returns and losses of the DAX and the FTSE 100 on a log-log scale with least squares lines (Figure"
+          }
+        },
+        {
+          "path": "Ch13/SFEtimegarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtimegarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Simulated GARCH(1,1) process with its conditional volatility band, driven by the noise of SFEtimewn (Figure 13.2)."
+          }
+        },
+        {
+          "path": "Ch13/SFEtimeret/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtimeret",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Daily log returns of the DAX and the FTSE 100, December 2016 to November 2026 (Figure 13.3)."
+          }
+        },
+        {
+          "path": "Ch13/SFEtimewn/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtimewn",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Gaussian white noise, n = 1000 (Figure 13.1)."
+          }
+        },
+        {
+          "path": "Ch13/SFEvolForecast/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolForecast",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "QLIKE comparison of historical, EWMA, GARCH, TGARCH, HAR and VIX variance forecasts for the DAX and the S&P 500 (Table"
+          }
+        },
+        {
+          "path": "Ch13/SFEvolgarchest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolgarchest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "GARCH(1,1) and one-sided kernel estimates of the next-day volatility of the DAX and the FTSE 100 (Figure 13.10)."
+          }
+        },
+        {
+          "path": "Ch14/SFECondVola/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFECondVola",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "GARCH, FIGARCH, HYGARCH, APARCH and FIAPARCH models with Student-t innovations for four return series (Table 14.8, Figure 14.5)."
+          }
+        },
+        {
+          "path": "Ch14/SFEarfima/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEarfima",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "ARFIMA(1,d,1) processes with d = 0.4 and d = -0.4: paths, sample and theoretical autocorrelations (Figure 14.3)."
+          }
+        },
+        {
+          "path": "Ch14/SFEcomplogreturns/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcomplogreturns",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Daily log returns of the FTSE 100, Bayer, Siemens and Volkswagen, December 2016 to November 2026 (Figure 14.4)."
+          }
+        },
+        {
+          "path": "Ch14/SFEfbmplots/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfbmplots",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Two paths of a standard fractional Brownian motion with Hurst exponents H = 0.2 and H = 0.8 (Figure 14.1)."
+          }
+        },
+        {
+          "path": "Ch14/SFEfdescStat/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfdescStat",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Descriptive statistics of the returns of the FTSE 100, Bayer, Siemens and Volkswagen (Table 14.4)."
+          }
+        },
+        {
+          "path": "Ch14/SFEfgnacf/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfgnacf",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Fractional Gaussian noise with H = 0.2 and H = 0.8: paths, sample and theoretical autocorrelations (Figure 14.2)."
+          }
+        },
+        {
+          "path": "Ch14/SFEgphTestResults/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgphTestResults",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "GPH and local Whittle estimates of the memory parameter of absolute and squared returns (Table 14.6)."
+          }
+        },
+        {
+          "path": "Ch14/SFElmEstimators/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElmEstimators",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Bias and root mean squared error of the GPH, local Whittle and exact maximum likelihood estimators of d (Table 14.3)."
+          }
+        },
+        {
+          "path": "Ch14/SFElmRV/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElmRV",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Long memory of the realised variance of bitcoin and forecasts with ARFIMA, HAR and AR models (Table 14.9, Figure 14.6)."
+          }
+        },
+        {
+          "path": "Ch14/SFElmSpurious/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElmSpurious",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Split-sample, KPSS and Phillips-Perron tests of long memory against spurious long memory (Table 14.7)."
+          }
+        },
+        {
+          "path": "Ch14/SFElmTests/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElmTests",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo study of the size and power of the R/S, V/S and Lobato-Robinson tests for long memory (Table 14.2)."
+          }
+        },
+        {
+          "path": "Ch14/SFEresvarTest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEresvarTest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "V/S and Lobato-Robinson tests for long memory in absolute and squared returns (Table 14.5)."
+          }
+        },
+        {
+          "path": "Ch15/SFENewsImpactCurve/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFENewsImpactCurve",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Local linear estimates of the news impact curve of the DAX and of bitcoin (Figure 15.4)."
+          }
+        },
+        {
+          "path": "Ch15/SFEbtcCalls/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbtcCalls",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Bitcoin calls: Black-Scholes, GARCH and TGARCH prices against transaction prices (Table 15.5, Figure 15.6)."
+          }
+        },
+        {
+          "path": "Ch15/SFEbtcHourly/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEbtcHourly",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Hourly prices and returns of bitcoin, January 2022 to November 2026 (Figure 15.1)."
+          }
+        },
+        {
+          "path": "Ch15/SFEdaxReturnDistribution/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdaxReturnDistribution",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Kernel density of the daily DAX returns and of a normal distribution (Figure 15.3)."
+          }
+        },
+        {
+          "path": "Ch15/SFEgarchM/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgarchM",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "GARCH-M and TGARCH-M models for the daily returns of the DAX and of bitcoin (Table 15.3)."
+          }
+        },
+        {
+          "path": "Ch15/SFEgarchOptions/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgarchOptions",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "GARCH and TGARCH option prices against Black-Scholes prices in a simulation (Table 15.2, Figure 15.5)."
+          }
+        },
+        {
+          "path": "Ch15/SFElpCompare/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElpCompare",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Bias and mean squared error of the direct and the residual-based local linear estimator of the conditional variance (Table 15.1)."
+          }
+        },
+        {
+          "path": "Ch15/SFEvolfunction/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolfunction",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Local linear estimates of the conditional variance function of bitcoin and of the EUR/USD exchange rate (Figure 15.2)."
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-23"
+      "scanned_on": "2026-12-24"
     },
     "1487083314": {
       "fingerprint": {
@@ -57009,7 +57460,7 @@
       "name": "Mihai Achim",
       "type": "User",
       "orcid": "",
-      "checked_on": "2026-11-24"
+      "checked_on": "2026-12-24"
     },
     "josterri": {
       "login": "josterri",
