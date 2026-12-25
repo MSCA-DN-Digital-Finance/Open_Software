@@ -6226,14 +6226,14 @@
       "fingerprint": {
         "id": 57884663,
         "full_name": "QuantLet/SFM2-SS16-ToDo",
-        "pushed_at": "2026-10-20T03:35:39Z",
+        "pushed_at": "2026-12-25T10:38:02Z",
         "default_branch": "master",
         "description": "For the student projects of SFM2 course, SS16",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "8f5446d824a50ce39bf79541e6f2543e1e5e497e",
+      "commit": "357a89179f18c2636245154fdb4a939b0ac1c176",
       "metainfo": [
         {
           "path": "SFEAdfKpss/Metainfo.txt",
@@ -6268,7 +6268,28 @@
             "nameofquantlet": "SFE_BoxJen",
             "author": "Sophie Stadlinger, Karolina Stanczak, Megang Junile",
             "publishedin": "Statistics of Financial Markets II",
-            "description": "SFE_BoxJen code introduces the Box-Jenkins Method. First, it simulates an ARMA process and tests it for a unit root with"
+            "datafile": "series.csv",
+            "description": "Reproduces the Chapter 36 Box-Jenkins example using 5,000 simulated ARMA(2,1) observations. Compares ARMA orders including ARMA(2,0), tests residuals and evaluates"
+          }
+        },
+        {
+          "path": "SFE_BoxJenAbs/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFE_BoxJenAbs",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets, Chapter 36",
+            "datafile": "GDAXI.csv",
+            "description": "Selects an ARMA model for absolute daily DAX log returns and evaluates 249 one-day forecasts against the training mean, median"
+          }
+        },
+        {
+          "path": "SFE_BoxJenDAX/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFE_BoxJenDAX",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets, Chapter 36",
+            "datafile": "GDAXI.csv",
+            "description": "Fits nine ARMA models to daily DAX log returns through 2025 and evaluates 249 one-step forecasts in 2026. Compares serial"
           }
         },
         {
@@ -6331,11 +6352,12 @@
         "QuantLetTeam",
         "Staures92",
         "StefanGam",
+        "haerdle",
         "jurahel",
         "lborke",
         "schultkr"
       ],
-      "scanned_on": "2026-11-13"
+      "scanned_on": "2026-12-25"
     },
     "58620732": {
       "fingerprint": {
@@ -13510,14 +13532,14 @@
       "fingerprint": {
         "id": 72103182,
         "full_name": "QuantLet/SFE",
-        "pushed_at": "2026-12-23T16:22:03Z",
+        "pushed_at": "2026-12-25T13:51:40Z",
         "default_branch": "master",
         "description": "Quantnet: SFE quantlets",
         "language": "R",
         "license": null,
         "archived": false
       },
-      "commit": "521098844cc3487507cc35892b21e6f4d764a0a7",
+      "commit": "6d07683fd0e579b2e2b62f39652ef0a5b3f21d8e",
       "metainfo": [
         {
           "path": "QID-1137-SFEfgnacf/Metainfo.txt",
@@ -15080,6 +15102,26 @@
           }
         },
         {
+          "path": "SFEnnDAX/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnDAX",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets, Chapter 20",
+            "datafile": "GDAXI.csv",
+            "description": "Forecasts absolute DAX log returns with a four-unit neural network and compares 249 one-day forecasts with ARMA(1,2) and the training"
+          }
+        },
+        {
+          "path": "SFEnnLab/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnLab",
+            "author": "Wolfgang Karl Härdle",
+            "publishedin": "Statistics of Financial Markets, Chapter 20",
+            "datafile": "GDAXI.csv, RUT.csv",
+            "description": "Tests cross-market look-ahead bias with the Russell 2000, evaluates a DAX loss alarm and replicates a butterfly payoff with three"
+          }
+        },
+        {
           "path": "SFEportfolio/Metainfo.txt",
           "fields": {
             "nameofquantlet": "SFEportfolio",
@@ -15185,7 +15227,7 @@
         "ochaff",
         "yxxexe"
       ],
-      "scanned_on": "2026-12-24"
+      "scanned_on": "2026-12-25"
     },
     "72649752": {
       "fingerprint": {
@@ -54359,14 +54401,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-24T10:14:13Z",
+        "pushed_at": "2026-12-24T16:16:30Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "616734ddb1e5500c1a791872c04284dc2e5857dc",
+      "commit": "6dab1de976edc5b053d940e2892a5c8d8c65e8de",
       "metainfo": [
         {
           "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
@@ -55616,13 +55658,193 @@
             "publishedin": "Statistics of Financial Markets",
             "description": "Local linear estimates of the conditional variance function of bitcoin and of the EUR/USD exchange rate (Figure 15.2)."
           }
+        },
+        {
+          "path": "Ch16/SFEVaRbank/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRbank",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "RMA and EMA forecasts of the Value at Risk of a bond portfolio, 1993-1995 and 2021-2023 (Figure 16.1)."
+          }
+        },
+        {
+          "path": "Ch16/SFEVaResTest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaResTest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Test of the expected shortfall above a threshold for RMA and EMA forecasts (Table 16.4)."
+          }
+        },
+        {
+          "path": "Ch16/SFEVaRmodels/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRmodels",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Backtest of six models for Value at Risk and expected shortfall: bonds, stocks and bitcoin (Table 16.5, Figure 16.5)."
+          }
+        },
+        {
+          "path": "Ch16/SFEVaRqqplot/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRqqplot",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Normal QQ plots of the change in value of a bond portfolio divided by its VaR forecast, 1994 and 2022"
+          }
+        },
+        {
+          "path": "Ch16/SFEVaRtimeplot2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRtimeplot2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Time diagram of the losses beyond the 80% VaR of a bond portfolio, 2020-2023 (Figure 16.3)."
+          }
+        },
+        {
+          "path": "Ch16/SFEtrafficLight/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtrafficLight",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Traffic light approach: exact probabilities of the zones and exceedances of a bond portfolio since 1987 (Table 16.2, Figure 16.4)."
+          }
+        },
+        {
+          "path": "Ch17/SFE3dim/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFE3dim",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Scatterplots of the GARCH residuals of three German stocks and of their ranks (Figure 17.12)."
+          }
+        },
+        {
+          "path": "Ch17/SFEVaRHAC/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRHAC",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Backtest of the Value at Risk of three stocks with simple and hierarchical Gumbel copulae (Table 17.7, Figure 17.13)."
+          }
+        },
+        {
+          "path": "Ch17/SFEVaRcopulaSIM2ptv/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVaRcopulaSIM2ptv",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Backtest of the Value at Risk of two stocks with five time-varying copulae and two types of margins (Table 17.6,"
+          }
+        },
+        {
+          "path": "Ch17/SFEclaytonMC/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEclaytonMC",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo sample of the Clayton copula with uniform and normal margins (Figure 17.6)."
+          }
+        },
+        {
+          "path": "Ch17/SFEcopVaRindex/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEcopVaRindex",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Value at Risk of a portfolio of four country funds with six copulae and two types of margins (Table 17.3)."
+          }
+        },
+        {
+          "path": "Ch17/SFEdynCop/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdynCop",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Copula parameters and tail dependence in moving windows of 250 days (Figure 17.10)."
+          }
+        },
+        {
+          "path": "Ch17/SFEfrechet/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEfrechet",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Frechet-Hoeffding bounds and product copula (Figure 17.2)."
+          }
+        },
+        {
+          "path": "Ch17/SFEgaussCop/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgaussCop",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Density and distribution function of the Gaussian copula (Figure 17.3)."
+          }
+        },
+        {
+          "path": "Ch17/SFEplotCop/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEplotCop",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Contours of bivariate densities with Gaussian, Clayton, Frank and Gumbel copulae and equal Kendall's tau (Figure 17.1)."
+          }
+        },
+        {
+          "path": "Ch17/SFEresDens/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEresDens",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Kernel density estimates of the GARCH residuals of ThyssenKrupp and Volkswagen (Figure 17.8)."
+          }
+        },
+        {
+          "path": "Ch17/SFEstaticCop/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEstaticCop",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Static copulae for two German stocks: estimation, AIC and goodness of fit (Tables 17.4 and 17.5, Figure 17.9); data and"
+          }
+        },
+        {
+          "path": "Ch17/SFEtCop/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtCop",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Density and distribution function of the t copula (Figure 17.4)."
+          }
+        },
+        {
+          "path": "Ch17/SFEtMC/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtMC",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Monte Carlo sample of a three-dimensional t copula (Figure 17.7)."
+          }
+        },
+        {
+          "path": "Ch17/SFEtailDep/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtailDep",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Lower and upper tail dependence of four pairs of assets and fitted copulae (Table 17.2, Figure 17.5)."
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-24"
+      "scanned_on": "2026-12-25"
     },
     "1487083314": {
       "fingerprint": {
@@ -55934,7 +56156,7 @@
       "name": "",
       "type": "User",
       "orcid": "",
-      "checked_on": "2026-11-25"
+      "checked_on": "2026-12-25"
     },
     "Cordelia8": {
       "login": "Cordelia8",
