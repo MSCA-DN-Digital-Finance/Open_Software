@@ -47299,14 +47299,14 @@
       "fingerprint": {
         "id": 1134924329,
         "full_name": "QuantLet/FINDER-LLM",
-        "pushed_at": "2026-12-07T14:56:08Z",
+        "pushed_at": "2026-12-26T13:24:04Z",
         "default_branch": "main",
         "description": null,
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "0e9820a55fa0ae4d4ca470c25d49daa7ee406303",
+      "commit": "efe5ba284408c497d9993d20960ae3fa8f3dc132",
       "metainfo": [
         {
           "path": "Metainfo.txt",
@@ -47323,7 +47323,7 @@
         "david86888",
         "rahu12t111"
       ],
-      "scanned_on": "2026-12-07"
+      "scanned_on": "2026-12-27"
     },
     "1135788612": {
       "fingerprint": {
@@ -54401,14 +54401,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-24T16:16:30Z",
+        "pushed_at": "2026-12-26T14:23:01Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "6dab1de976edc5b053d940e2892a5c8d8c65e8de",
+      "commit": "49638c5a54c9478ea120460978280a3abfda39d7",
       "metainfo": [
         {
           "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
@@ -55838,13 +55838,166 @@
             "publishedin": "Statistics of Financial Markets",
             "description": "Lower and upper tail dependence of four pairs of assets and fitted copulae (Table 17.2, Figure 17.5)."
           }
+        },
+        {
+          "path": "Ch18/SFEMeanExcessFun/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEMeanExcessFun",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Empirical mean excess function and the functions implied by the POT and Hill estimators (Figure 18.13)."
+          }
+        },
+        {
+          "path": "Ch18/SFEclose/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEclose",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Closing prices of Bayer, BMW, Siemens and Volkswagen (Figure 18.1); data of all Quantlets of the chapter."
+          }
+        },
+        {
+          "path": "Ch18/SFEdenport/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdenport",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Relative frequency of large losses and gains on logarithmic scales (Figure 18.4)."
+          }
+        },
+        {
+          "path": "Ch18/SFEevt1/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEevt1",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Densities of the Gumbel, Frechet and Weibull distributions (Figure 18.6)."
+          }
+        },
+        {
+          "path": "Ch18/SFEevt2/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEevt2",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "PP plots of pseudo random numbers with extreme value distributions (Figure 18.7)."
+          }
+        },
+        {
+          "path": "Ch18/SFEevtexample/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEevtexample",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Illustration of block maxima and of excesses over a threshold (Figures 18.5 and 18.10)."
+          }
+        },
+        {
+          "path": "Ch18/SFEextremalIndex/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEextremalIndex",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Extremal index of losses and GARCH residuals, declustering, extremal index of an ARCH(1) process (Figure 18.17)."
+          }
+        },
+        {
+          "path": "Ch18/SFEgpdist/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEgpdist",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Densities of the generalised Pareto distribution (Figure 18.11)."
+          }
+        },
+        {
+          "path": "Ch18/SFEhillquantile/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEhillquantile",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Tail parameter, Value at Risk and expected shortfall with six methods for four series (Table 18.2)."
+          }
+        },
+        {
+          "path": "Ch18/SFEportfolio/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEportfolio",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Normal PP plot and QQ plot of the portfolio returns (Figure 18.3)."
+          }
+        },
+        {
+          "path": "Ch18/SFEportlogreturns/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEportlogreturns",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Daily log returns of four stocks and their portfolio, summary statistics (Table 18.1, Figure 18.2)."
+          }
+        },
+        {
+          "path": "Ch18/SFEreturnLevel/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEreturnLevel",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Return levels of the largest daily loss of a year of the S&P 500 and return period of the crash"
+          }
+        },
+        {
+          "path": "Ch18/SFEtailGEV/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtailGEV",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Block maxima of the portfolio losses: GEV estimation, PP plot and QQ plot (Figure 18.8)."
+          }
+        },
+        {
+          "path": "Ch18/SFEtailGPareto/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEtailGPareto",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Excesses of the portfolio losses: GPD estimation, PP plot and QQ plot (Figure 18.12)."
+          }
+        },
+        {
+          "path": "Ch18/SFEthreshold/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEthreshold",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Tail parameter and Value at Risk as functions of the threshold: POT and Hill estimators (Figure 18.14)."
+          }
+        },
+        {
+          "path": "Ch18/SFEvarEVTbacktest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvarEVTbacktest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Backtest of nine models for Value at Risk and expected shortfall: stocks, S&P 500 and bitcoin (Table 18.3, Figure 18.15)."
+          }
+        },
+        {
+          "path": "Ch18/SFEvarEVTparams/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvarEVTparams",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Parameters of the block maxima, POT and Hill models in moving windows (Figure 18.16)."
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-25"
+      "scanned_on": "2026-12-27"
     },
     "1487083314": {
       "fingerprint": {
@@ -55957,14 +56110,14 @@
       "fingerprint": {
         "id": 1512355499,
         "full_name": "QuantLet/FirmaSilica",
-        "pushed_at": "2026-12-26T13:19:00Z",
+        "pushed_at": "2026-12-27T00:03:54Z",
         "default_branch": "main",
         "description": "Quantlets of the paper Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania, with the open copy of the simulator",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "2caf8b6b58b1d39ab0b58067006a2043e27a932f",
+      "commit": "af1f511718ef223a14caf37590e7f53685155b05",
       "metainfo": [
         {
           "path": "FS_AIOwner/Metainfo.txt",
@@ -56206,9 +56359,10 @@
         }
       ],
       "contributors": [
+        "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-26"
+      "scanned_on": "2026-12-27"
     }
   },
   "users": {
