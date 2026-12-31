@@ -47347,14 +47347,14 @@
       "fingerprint": {
         "id": 1137415271,
         "full_name": "QuantLet/onchain-insights",
-        "pushed_at": "2026-12-18T09:56:37Z",
+        "pushed_at": "2026-12-30T19:40:47Z",
         "default_branch": "main",
         "description": "Data collection and analysis for onchain liquidity reserves for stablecoin pairs",
         "language": "Jupyter Notebook",
         "license": null,
         "archived": false
       },
-      "commit": "1fb10e60f5abc7242ec698486e1fcbbfc9e380cd",
+      "commit": "4ebb28df6dcaa0c7f5da3ba8e049f54c05aaf124",
       "metainfo": [
         {
           "path": "1. USDE binance depeg/Metainfo.txt",
@@ -47569,7 +47569,7 @@
             "nameofquantlet": "Can liquidity Dynamics warn of Stablecoin Depeg Risk - Figure 8",
             "author": "Owen Chaffard",
             "publishedin": "Can Liquidity Dynamics Warn of a Stablecoin Depeg?",
-            "datafile": "lp_exact_widths_1_50.csv, rolling_meff_bic_unclipped.csv",
+            "datafile": "lp_exact_widths_1_50.csv, rolling_modelfree_dim_bcv.csv",
             "description": "Shows the spatial low-pass filtering effect of the degree-7 Gegenbauer projection on pre-holdout empirical LP position widths (raw liquidity density"
           }
         },
@@ -47590,7 +47590,7 @@
         "ochaff",
         "ochaffard"
       ],
-      "scanned_on": "2026-12-18"
+      "scanned_on": "2026-12-31"
     },
     "1146941736": {
       "fingerprint": {
@@ -52693,14 +52693,14 @@
       "fingerprint": {
         "id": 1236731445,
         "full_name": "QuantLet/Spline-EMD-vs.-IRMF-Test",
-        "pushed_at": "2026-11-30T23:28:43Z",
+        "pushed_at": "2026-12-31T08:56:52Z",
         "default_branch": "main",
         "description": null,
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "552188137f0e426482973e56c9a685857c68e3f4",
+      "commit": "408317a5de31980235f1d61f1381afbf1d55da90",
       "metainfo": [
         {
           "path": "Metainfo.txt",
@@ -52716,7 +52716,7 @@
         "EmmaW-0731",
         "StefanGam"
       ],
-      "scanned_on": "2026-12-02"
+      "scanned_on": "2026-12-31"
     },
     "1241287755": {
       "fingerprint": {
@@ -54401,14 +54401,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-26T14:23:01Z",
+        "pushed_at": "2026-12-31T11:02:34Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "49638c5a54c9478ea120460978280a3abfda39d7",
+      "commit": "fde930b9ae6896e12e03f352d3bb929590690342",
       "metainfo": [
         {
           "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
@@ -55991,13 +55991,112 @@
             "publishedin": "Statistics of Financial Markets",
             "description": "Parameters of the block maxima, POT and Hill models in moving windows (Figure 18.16)."
           }
+        },
+        {
+          "path": "Ch19/SFEactivation/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEactivation",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Activation functions and their derivatives: logistic function, tanh, ReLU and GELU (Figure 19.7)."
+          }
+        },
+        {
+          "path": "Ch19/SFEdescgrad/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEdescgrad",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Paths of gradient descent, stochastic gradient descent and Adam on the error surface of a neuron (Figure 19.9)."
+          }
+        },
+        {
+          "path": "Ch19/SFEerrorsurf/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEerrorsurf",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Error surface of a single neuron for the OR function with threshold and logistic activation function (Figure 19.4)."
+          }
+        },
+        {
+          "path": "Ch19/SFElstmvol/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFElstmvol",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Forecasts of the realised variance of bitcoin with linear regressions, feedforward and LSTM networks (Table 19.2, Figure 19.18)."
+          }
+        },
+        {
+          "path": "Ch19/SFEnnarch/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnarch",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Conditional volatility of BMW with neural networks and GARCH (Table 19.4, Figure 19.21)."
+          }
+        },
+        {
+          "path": "Ch19/SFEnncrypto/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnncrypto",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Trading strategies with neural networks for eight cryptocurrencies, 2016-2026, and selection of the best of 80 networks (Table 19.3, Figures"
+          }
+        },
+        {
+          "path": "Ch19/SFEnncurse/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnncurse",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Estimation error of a neural network, the local linear estimator and linear regression as a function of the dimension (Figure"
+          }
+        },
+        {
+          "path": "Ch19/SFEnnfit/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnfit",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Bias and variance of network estimates of a regression function; data and network functions of the chapter (Figure 19.10)."
+          }
+        },
+        {
+          "path": "Ch19/SFEnnjpyusd/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnjpyusd",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Forecasts of the exchange rate JPY/USD with neural networks: levels against returns (Table 19.1, Figure 19.17)."
+          }
+        },
+        {
+          "path": "Ch19/SFEnnvar/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEnnvar",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Value at Risk with neural networks and quantile regression: backtest for BMW and the S&P 500 (Table 19.5, Figure 19.22)."
+          }
+        },
+        {
+          "path": "Ch19/SFEvanishing/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvanishing",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Vanishing and exploding gradients of recurrent networks and memory of an LSTM network (Figure 19.16)."
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-27"
+      "scanned_on": "2026-12-31"
     },
     "1487083314": {
       "fingerprint": {
