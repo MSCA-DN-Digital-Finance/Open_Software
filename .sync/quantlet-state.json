@@ -54401,14 +54401,14 @@
       "fingerprint": {
         "id": 1485092004,
         "full_name": "QuantLet/SFE6",
-        "pushed_at": "2026-12-31T11:02:34Z",
+        "pushed_at": "2026-12-31T15:18:51Z",
         "default_branch": "main",
         "description": "Python QuantLets for Statistics of Financial Markets, sixth edition",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "fde930b9ae6896e12e03f352d3bb929590690342",
+      "commit": "5bc3855c344815e8c3bac4947a220bb8821b20c4",
       "metainfo": [
         {
           "path": "Ch01/SFEbtcStraddle/Metainfo.txt",
@@ -56090,13 +56090,94 @@
             "publishedin": "Statistics of Financial Markets",
             "description": "Vanishing and exploding gradients of recurrent networks and memory of an LSTM network (Figure 19.16)."
           }
+        },
+        {
+          "path": "Ch20/SFEPCA/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEPCA",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Loadings of the first three principal components of the changes of implied volatilities (Figure 20.3)."
+          }
+        },
+        {
+          "path": "Ch20/SFEVolaCov/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVolaCov",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Covariance matrix of the first differences of the VDAX sub-indices and unit root tests (Table 20.1)."
+          }
+        },
+        {
+          "path": "Ch20/SFEVolaPCA/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVolaPCA",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Principal components of the term structure of implied volatilities; data and functions of the chapter (Tables 20.2 and 20.3)."
+          }
+        },
+        {
+          "path": "Ch20/SFEVolaTermStructure/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEVolaTermStructure",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Term structure of implied volatilities at the money: VDAX sub-indices and volatility indices of the S&P 500 (Figure 20.2)."
+          }
+        },
+        {
+          "path": "Ch20/SFEmaxLoss/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEmaxLoss",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Maximum Loss over an ellipse of two principal components (Table 20.6, Figure 20.6)."
+          }
+        },
+        {
+          "path": "Ch20/SFEstraddleRisk/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEstraddleRisk",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Daily profit and loss of straddle portfolios: full valuation and Taylor approximations (Table 20.5, Figure 20.5)."
+          }
+        },
+        {
+          "path": "Ch20/SFEvolaBacktest/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolaBacktest",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Backtest of the 99% VaR and the Maximum Loss of volatility portfolios (Table 20.7, Figure 20.7)."
+          }
+        },
+        {
+          "path": "Ch20/SFEvolaStability/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolaStability",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Stability of the principal components of implied volatilities: tests of eigenvalues and rolling windows (Table 20.4, Figure 20.4)."
+          }
+        },
+        {
+          "path": "Ch20/SFEvolsurfKernel/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "SFEvolsurfKernel",
+            "author": "Daniel Traian Pele",
+            "publishedin": "Statistics of Financial Markets",
+            "description": "Implied volatility surfaces of DAX and bitcoin options, local linear smoothing (Figure 20.1)."
+          }
         }
       ],
       "contributors": [
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-31"
+      "scanned_on": "2027-01-01"
     },
     "1487083314": {
       "fingerprint": {
@@ -56209,251 +56290,292 @@
       "fingerprint": {
         "id": 1512355499,
         "full_name": "QuantLet/FirmaSilica",
-        "pushed_at": "2026-12-27T00:03:54Z",
+        "pushed_at": "2027-01-01T00:04:27Z",
         "default_branch": "main",
         "description": "Quantlets of the paper Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania, with the open copy of the simulator",
         "language": "Python",
         "license": null,
         "archived": false
       },
-      "commit": "af1f511718ef223a14caf37590e7f53685155b05",
+      "commit": "72f876daace99f6f2bdb04920d115b6942e9102a",
       "metainfo": [
         {
-          "path": "FS_AIOwner/Metainfo.txt",
+          "path": "quantlets/FS_AccountsVintage/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_AIOwner",
+            "nameofquantlet": "FS_AccountsVintage",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "prompt_texts.json consts.json",
-            "description": "The question put to the AI owner and the tools of the interview: the system text and the question of"
+            "description": "Logistic regression and gradient boosting fitted on the information given to the AI owner (accounts of t-2, register of t-1),"
           }
         },
         {
-          "path": "FS_BenchmarkForecasts/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "FS_BenchmarkForecasts",
-            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
-            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "consts.json",
-            "description": "The forecasts of registration that use no language model, on the information given to the AI owner (the regime of"
-          }
-        },
-        {
-          "path": "FS_Collections/Metainfo.txt",
+          "path": "quantlets/FS_Collections/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_Collections",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "level_check_collections_20261212.csv",
-            "description": "Level check: microenterprise tax of the panel under the registered regime next to the cash receipts of the same tax"
+            "description": "Level check: microenterprise tax of the panel under the registered regime and under the AI owner, next to the cash"
           }
         },
         {
-          "path": "FS_DerivedAnalyses/Metainfo.txt",
+          "path": "quantlets/FS_Decomposition/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_DerivedAnalyses",
+            "nameofquantlet": "FS_Decomposition",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "consts.json",
-            "description": "The analyses built on the probabilities of the forecasts and on the valuation of the firms: averages and the median"
+            "description": "Number of exits and allocation across firms. Table 10 uses the full period and omits 2023 in the second comparison."
           }
         },
         {
-          "path": "FS_Descriptives/Metainfo.txt",
+          "path": "quantlets/FS_Descriptives/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_Descriptives",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "descriptive_table_20261215.csv sampling_frames_20261215.csv desc_heat.csv",
             "description": "Firms and tax status in the reform years 2018, 2023, 2024 and 2025 (filers, filing in the next year, median"
           }
         },
         {
-          "path": "FS_ErrorsByQuantity/Metainfo.txt",
+          "path": "quantlets/FS_Direct2024_2025/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_ErrorsByQuantity",
+            "nameofquantlet": "FS_Direct2024_2025",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "by_quantity_20261222.csv by_quantity_gains_20261222.csv",
-            "description": "Mean annual error by quantity forecast, 2018 to 2026, for the five language models and the matched historical forecast: combined"
+            "description": "The simulated change in microenterprise and profit tax liability between the preceding and the enacted schedule in 2024 and 2025,"
           }
         },
         {
-          "path": "FS_ErrorsByYear/Metainfo.txt",
+          "path": "quantlets/FS_DirectAllYears/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_DirectAllYears",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The AI owner (Claude Haiku 5.5) asked in each panel year, 2018 to 2026: absolute error in combined microenterprise and"
+          }
+        },
+        {
+          "path": "quantlets/FS_DirectPipeline/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_DirectPipeline",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "Code of the AI owner forecast: construction of the prompts for each panel year from the register and the public"
+          }
+        },
+        {
+          "path": "quantlets/FS_ErrorsByYear/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_ErrorsByYear",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "haiku_allyears_20261212.csv law_variants_20261214.csv when_models_sol_20261219.csv combine_20261219.csv mechanical_t2_20261215.csv info_t2_20261214.csv filing_gap.csv",
-            "description": "Absolute error in combined tax liability by year, 2018 to 2026, for the ten forecasts of the paper: the five"
+            "description": "Table 7. Annual absolute errors of ten forecasts of combined tax liability in million lei. Registration uses accounts through t-2."
           }
         },
         {
-          "path": "FS_FirmPanel/Metainfo.txt",
+          "path": "quantlets/FS_ExitAllocation/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_ExitAllocation",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The same number of additional exits from the microenterprise regime allocated by the AI owner, uniformly, by tax saving and"
+          }
+        },
+        {
+          "path": "quantlets/FS_ExposureRule/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_ExposureRule",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "Exposure of firms to a change of rules, computed before the forecast: share of firms for which the fiscal calculator"
+          }
+        },
+        {
+          "path": "quantlets/FS_Figures/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_Figures",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "Figure 2 and Figures F.1 and J.1. Figure J.1 displays percentile confidence intervals. Table 8 reports two-step confidence intervals."
+          }
+        },
+        {
+          "path": "quantlets/FS_FirmGroup/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_FirmGroup",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "Error of the response of the AI owner applied at the level of the firm and at the level of"
+          }
+        },
+        {
+          "path": "quantlets/FS_FirmPanel/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_FirmPanel",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "consts.json statement_files.csv register_files.csv first_release_files.csv activity_codes.csv activity_classes.csv",
-            "description": "Code that builds the firm-level tables of the paper from public files. public_sources.py reads the financial statements and the register"
+            "description": "Code that builds the firm-level panel from public sources: download of the published financial statements, exchange rates, the register of"
           }
         },
         {
-          "path": "FS_GainsByKindOfYear/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "FS_GainsByKindOfYear",
-            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
-            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "when_models_sol_20261219.csv law_variants_periods_20261219.csv",
-            "description": "Gain of each language model over the matched historical forecast in years with and without a change of rules and"
-          }
-        },
-        {
-          "path": "FS_HindsightWeights/Metainfo.txt",
+          "path": "quantlets/FS_HindsightWeights/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_HindsightWeights",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "law_variants_20261214.csv info_t2_20261214.csv",
-            "description": "Minimum absolute errors that a weighted average of the four historical forecasts, and of these with logistic regression and gradient"
+            "description": "Minimum absolute errors, as totals over the years, that a weighted average of the historical and statistical forecasts on the"
           }
         },
         {
-          "path": "FS_HistoricalForecast/Metainfo.txt",
+          "path": "quantlets/FS_Inference/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_HistoricalForecast",
+            "nameofquantlet": "FS_Inference",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "description": "The four historical forecasts of registration: every firm of the sampling frame receives the share of firms of its class"
+            "description": "Tables 8, 9 and 12 and Appendix G. Stored estimates, covariance of the signed totals, comparisons, coverage checks and confidence"
           }
         },
         {
-          "path": "FS_HistoricalForecasts/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "FS_HistoricalForecasts",
-            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
-            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "law_variants_20261214.csv law_variants_periods_20261219.csv sol_extra_20261219.csv",
-            "description": "The four historical forecasts on the accounts of t-2 next to Claude Haiku 5.5: transition rates common to all firms"
-          }
-        },
-        {
-          "path": "FS_LanguageModels/Metainfo.txt",
+          "path": "quantlets/FS_LanguageModels/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_LanguageModels",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "t2_gains_20261225.csv t2_years_20261225.csv t2_subsample_20261225.csv offsetting_law_versions_20261214.csv sol_groups_20261221_annual.csv ai_use_indicator_annual_20261219.csv exposure_admitted_20261219.csv sol_exposure_rule_20261221.csv",
-            "description": "The tables of the Online Appendix that set the language models next to the matched historical forecast, all on the"
+            "description": "The five language models that answer as the AI owner, Claude Haiku 5.5, GPT-6 Sol, Qwen 4, gpt-oss-120b and Nemotron"
           }
         },
         {
-          "path": "FS_MechanicalRule/Metainfo.txt",
+          "path": "quantlets/FS_LawVersions/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_MechanicalRule",
+            "nameofquantlet": "FS_LawVersions",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "mechanical_t2_20261215.csv",
-            "description": "The mechanical rule on the accounts of t-2, with no model and no fitted rates: a microenterprise that the rules"
+            "description": "The historical forecast in four versions on the accounts of t-2 (rates of the latest transition or of all earlier"
           }
         },
         {
-          "path": "FS_ModelAverages/Metainfo.txt",
+          "path": "quantlets/FS_LegalParameters/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_LegalParameters",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The rules of the microenterprise regime by year as coded for every forecast and for the fiscal calculator given to"
+          }
+        },
+        {
+          "path": "quantlets/FS_MaskedYears/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_MaskedYears",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The forecast of the AI owner in 2024, 2025 and 2026 with every calendar year in the prompt replaced by"
+          }
+        },
+        {
+          "path": "quantlets/FS_MechanicalLaw/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_MechanicalLaw",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The law applied mechanically, with no model and no fitted rates: a microenterprise that the rules of year t no"
+          }
+        },
+        {
+          "path": "quantlets/FS_MicroLine/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_MicroLine",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The microenterprise tax line alone: absolute error of the AI owner (Claude Haiku 5.5) and of Qwen 4 by year"
+          }
+        },
+        {
+          "path": "quantlets/FS_ModelAverages/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_ModelAverages",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "combine_20261219.csv",
             "description": "Averages of the probabilities of the language models, firm by firm, before the tax liability is computed: Claude Haiku 5.5"
           }
         },
         {
-          "path": "FS_Offsetting/Metainfo.txt",
+          "path": "quantlets/FS_Offsetting/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_Offsetting",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "sol_groups_20261221.csv sol_groups_20261221_annual.csv",
-            "description": "How the errors of five groups of firms contribute to the gain over the matched historical forecast, for Claude Haiku"
+            "description": "Signed errors in combined tax by five groups of firms (previous microenterprises below and above the staffing condition and others,"
           }
         },
         {
-          "path": "FS_Reassignment/Metainfo.txt",
+          "path": "quantlets/FS_OtherModels/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_OtherModels",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "The same prompts given to two open-weights models, Qwen 4 and gpt-oss-120b, and to Qwen 4 with reasoning on 1,280"
+          }
+        },
+        {
+          "path": "quantlets/FS_Reassignment/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_Reassignment",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "reassign_haiku_sol_20261219.csv reallocation_direct_20261216.csv",
-            "description": "Random reassignment of the probabilities of Claude Haiku 5.5 and of GPT-6 Sol among comparable firms (same sampling stratum, prior"
+            "description": "Conditional reassignment of the probabilities of five language models and the matched historical forecast within annual cells of sampling stratum,"
           }
         },
         {
-          "path": "FS_Reproduce/Metainfo.txt",
+          "path": "quantlets/FS_Reforms/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_Reproduce",
+            "nameofquantlet": "FS_Reforms",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "t2_gains_20261225.csv t2_years_20261225.csv law_variants_20261214.csv haiku_allyears_20261212.csv mechanical_t2_20261215.csv info_t2_20261214.csv combine_20261219.csv sol_exposure_rule_20261221.csv offsetting_law_versions_20261214.csv sol_groups_20261221.csv sol_groups_20261221_annual.csv exposure_admitted_20261219.csv reassign_haiku_sol_20261219.csv consts.json",
-            "description": "One program that redoes the aggregate results of the paper from firm-level data and compares them with the published files:"
+            "description": "The 2024 and 2025 reforms at fixed registration probabilities and with changes in probabilities. Table 14 and Appendix H. The"
           }
         },
         {
-          "path": "FS_Scoring/Metainfo.txt",
+          "path": "quantlets/FS_Results/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_Scoring",
+            "nameofquantlet": "FS_Results",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "description": "The scoring of forecasts of registration on the panel, in lei: the error of a forecast in combined tax liability,"
+            "description": "All 47 numbered tables and six figures of the manuscript and Online Appendix in LaTeX. The files are extracts. Cross-references"
           }
         },
         {
-          "path": "FS_SimulatedChanges/Metainfo.txt",
+          "path": "quantlets/FS_Selection/Metainfo.txt",
           "fields": {
-            "nameofquantlet": "FS_SimulatedChanges",
+            "nameofquantlet": "FS_Selection",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "impact_models_20261222.csv",
-            "description": "Simulated change in tax liability of the reforms of 2024 and 2025 for each language model: the effect of the"
+            "description": "Reproduce Table I.5 for four retrospective forecast selection rules with fixed and annually updated choices, two-step confidence intervals and reselection"
           }
         },
         {
-          "path": "FS_Simulator/Metainfo.txt",
+          "path": "quantlets/FS_Sensitivity/Metainfo.txt",
+          "fields": {
+            "nameofquantlet": "FS_Sensitivity",
+            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
+            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
+            "description": "Select the two most accurate forecasts on earlier years. Reproduce the timing, omission, reassignment and reform comparisons in B.2, H.1,"
+          }
+        },
+        {
+          "path": "quantlets/FS_Simulator/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_Simulator",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "index.html data/meta.json data/c0.json to data/c500000.json (21 files, one for each revenue ceiling)",
-            "description": "The open copy of the Firma Silica simulator, in Romanian and English: a page that shows the budget effect of"
+            "description": "The Firma Silica simulator: the local application that computes the budget effect of a change of ceiling, rate or employee"
           }
         },
         {
-          "path": "FS_StatisticalForecasts/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "FS_StatisticalForecasts",
-            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
-            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "info_t2_20261214.csv interval_check_20000_2025_20261214.csv",
-            "description": "Logistic regression and gradient boosting fitted on earlier years with the accounts of t-2, the same accounts that the language"
-          }
-        },
-        {
-          "path": "FS_TwoSchedules2024/Metainfo.txt",
+          "path": "quantlets/FS_TwoSchedules2024/Metainfo.txt",
           "fields": {
             "nameofquantlet": "FS_TwoSchedules2024",
             "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
             "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "national_t2_20261225.json",
-            "description": "The matched historical forecast on all firms of the sampling frame for 2024, 2025 and 2026: firms and liabilities under"
-          }
-        },
-        {
-          "path": "FS_Valuation/Metainfo.txt",
-          "fields": {
-            "nameofquantlet": "FS_Valuation",
-            "author": "Daniel Traian Pele, Miruna Mazurencu-Marinescu-Pele, Antoaneta Amza, Andrew Bulata",
-            "publishedin": "Firma Silica: Using AI to Forecast Corporate Tax Liabilities in Romania",
-            "datafile": "consts.json",
-            "description": "The valuation of a firm''s registration in lei: the microenterprise tax it owes in year t as a microenterprise and"
+            "description": "The simulator applied to 2024 under the enacted schedule and under the preceding one: firms with access to the regime"
           }
         }
       ],
@@ -56461,7 +56583,7 @@
         "StefanGam",
         "danpele"
       ],
-      "scanned_on": "2026-12-27"
+      "scanned_on": "2027-01-01"
     }
   },
   "users": {
